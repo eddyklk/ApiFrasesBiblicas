@@ -1,0 +1,5455 @@
+[
+  {
+    "id": 1,
+    "texto": "Todo lo puedo en Cristo que me fortalece.",
+    "autor": "Filipenses 4:13",
+    "fecha": "2026-01-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 2,
+    "texto": "No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios.",
+    "autor": "Isaías 41:10",
+    "fecha": "2026-01-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 3,
+    "texto": "El Señor es mi pastor; nada me faltará.",
+    "autor": "Salmos 23:1",
+    "fecha": "2026-01-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 4,
+    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes.",
+    "autor": "Josué 1:9",
+    "fecha": "2026-01-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 5,
+    "texto": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice el Señor.",
+    "autor": "Jeremías 29:11",
+    "fecha": "2026-01-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 6,
+    "texto": "La paz os dejo, mi paz os doy; yo no os la doy como el mundo la da.",
+    "autor": "Juan 14:27",
+    "fecha": "2026-01-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 7,
+    "texto": "Encomienda al Señor tu camino, confía en él, y él hará.",
+    "autor": "Salmos 37:5",
+    "fecha": "2026-01-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 8,
+    "texto": "El amor es sufrido, es benigno; el amor no tiene envidia.",
+    "autor": "1 Corintios 13:4",
+    "fecha": "2026-01-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 9,
+    "texto": "Jehová es mi luz y mi salvación; ¿de quién temeré?",
+    "autor": "Salmos 27:1",
+    "fecha": "2026-01-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 10,
+    "texto": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+    "autor": "Mateo 7:7",
+    "fecha": "2026-01-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 11,
+    "texto": "El que habita al abrigo del Altísimo morará bajo la sombra del Omnipotente.",
+    "autor": "Salmos 91:1",
+    "fecha": "2026-01-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 12,
+    "texto": "Fíate del Señor de todo tu corazón, y no te apoyes en tu propia prudencia.",
+    "autor": "Proverbios 3:5",
+    "fecha": "2026-01-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 13,
+    "texto": "Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros.",
+    "autor": "1 Tesalonicenses 5:18",
+    "fecha": "2026-01-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 14,
+    "texto": "Porque por gracia sois salvos por medio de la fe.",
+    "autor": "Efesios 2:8",
+    "fecha": "2026-01-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 15,
+    "texto": "Si Dios es por nosotros, ¿quién contra nosotros?",
+    "autor": "Romanos 8:31",
+    "fecha": "2026-01-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 16,
+    "texto": "Todo lo que hagáis, hacedlo de corazón, como para el Señor.",
+    "autor": "Colosenses 3:23",
+    "fecha": "2026-01-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 17,
+    "texto": "Mas los que esperan en el Señor tendrán nuevas fuerzas.",
+    "autor": "Isaías 40:31",
+    "fecha": "2026-01-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 18,
+    "texto": "Lámpara es a mis pies tu palabra, y lumbrera a mi camino.",
+    "autor": "Salmos 119:105",
+    "fecha": "2026-01-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 19,
+    "texto": "Clama a mí, y yo te responderé.",
+    "autor": "Jeremías 33:3",
+    "fecha": "2026-01-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 20,
+    "texto": "Este es el día que hizo el Señor; nos gozaremos y alegraremos en él.",
+    "autor": "Salmos 118:24",
+    "fecha": "2026-01-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 21,
+    "texto": "Bienaventurado el hombre que confía en el Señor.",
+    "autor": "Jeremías 17:7",
+    "fecha": "2026-02-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 22,
+    "texto": "Buscad primeramente el reino de Dios y su justicia.",
+    "autor": "Mateo 6:33",
+    "fecha": "2026-02-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 23,
+    "texto": "El corazón alegre hermosea el rostro.",
+    "autor": "Proverbios 15:13",
+    "fecha": "2026-02-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 24,
+    "texto": "Tú guardarás en completa paz a aquel cuyo pensamiento en ti persevera.",
+    "autor": "Isaías 26:3",
+    "fecha": "2026-02-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 25,
+    "texto": "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios.",
+    "autor": "Filipenses 4:6",
+    "fecha": "2026-02-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 26,
+    "texto": "Vuestra gentileza sea conocida de todos los hombres.",
+    "autor": "Filipenses 4:5",
+    "fecha": "2026-02-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 27,
+    "texto": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.",
+    "autor": "Salmos 46:1",
+    "fecha": "2026-02-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 28,
+    "texto": "Porque para Dios nada será imposible.",
+    "autor": "Lucas 1:37",
+    "fecha": "2026-02-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 29,
+    "texto": "Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.",
+    "autor": "Mateo 11:28",
+    "fecha": "2026-02-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 30,
+    "texto": "El que no ama, no ha conocido a Dios; porque Dios es amor.",
+    "autor": "1 Juan 4:8",
+    "fecha": "2026-02-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 31,
+    "texto": "Aguarda al Señor; esfuérzate, y aliéntese tu corazón.",
+    "autor": "Salmos 27:14",
+    "fecha": "2026-02-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 32,
+    "texto": "De cierto te bendeciré con abundancia y te multiplicaré grandemente.",
+    "autor": "Hebreos 6:14",
+    "fecha": "2026-02-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 33,
+    "texto": "Gracia y paz os sean multiplicadas.",
+    "autor": "2 Pedro 1:2",
+    "fecha": "2026-02-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 34,
+    "texto": "El amor nunca deja de ser.",
+    "autor": "1 Corintios 13:8",
+    "fecha": "2026-02-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 35,
+    "texto": "Jehová te bendiga, y te guarde.",
+    "autor": "Números 6:24",
+    "fecha": "2026-02-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 36,
+    "texto": "Cada buena dádiva y todo don perfecto desciende de lo alto.",
+    "autor": "Santiago 1:17",
+    "fecha": "2026-02-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 37,
+    "texto": "Bueno es el Señor para con todos.",
+    "autor": "Salmos 145:9",
+    "fecha": "2026-02-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 38,
+    "texto": "Hágase todo entre vosotros con amor.",
+    "autor": "1 Corintios 16:14",
+    "fecha": "2026-02-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 39,
+    "texto": "El gozo del Señor es vuestra fuerza.",
+    "autor": "Nehemías 8:10",
+    "fecha": "2026-02-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 40,
+    "texto": "No te canses, pues, de hacer bien.",
+    "autor": "Gálatas 6:9",
+    "fecha": "2026-02-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 41,
+    "texto": "Justificados, pues, por la fe, tenemos paz para con Dios.",
+    "autor": "Romanos 5:1",
+    "fecha": "2026-02-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 42,
+    "texto": "Jehová peleará por vosotros, y vosotros estaréis tranquilos.",
+    "autor": "Éxodo 14:14",
+    "fecha": "2026-02-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 43,
+    "texto": "Sed, pues, imitadores de Dios como hijos amados.",
+    "autor": "Efesios 5:1",
+    "fecha": "2026-02-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 44,
+    "texto": "Porque donde está vuestro tesoro, allí estará también vuestro corazón.",
+    "autor": "Mateo 6:21",
+    "fecha": "2026-02-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 45,
+    "texto": "La palabra de Dios es viva y eficaz.",
+    "autor": "Hebreos 4:12",
+    "fecha": "2026-02-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 46,
+    "texto": "Mas tú, Señor, eres Dios misericordioso y clemente.",
+    "autor": "Salmos 86:15",
+    "fecha": "2026-02-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 47,
+    "texto": "El camino de Dios es perfecto.",
+    "autor": "2 Samuel 22:31",
+    "fecha": "2026-02-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 48,
+    "texto": "Gracia, misericordia y paz, de Dios Padre y de Jesucristo.",
+    "autor": "2 Juan 1:3",
+    "fecha": "2026-02-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 49,
+    "texto": "Bendeciré al Señor en todo tiempo; su alabanza estará siempre en mi boca.",
+    "autor": "Salmos 34:1",
+    "fecha": "2026-03-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 50,
+    "texto": "Tu misericordia, Señor, llega hasta los cielos.",
+    "autor": "Salmos 36:5",
+    "fecha": "2026-03-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 51,
+    "texto": "El Señor es bueno, fortaleza en el día de la angustia.",
+    "autor": "Nahúm 1:7",
+    "fecha": "2026-03-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 52,
+    "texto": "Mi socorro viene del Señor, que hizo los cielos y la tierra.",
+    "autor": "Salmos 121:2",
+    "fecha": "2026-03-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 53,
+    "texto": "Sobre toda cosa guardada, guarda tu corazón.",
+    "autor": "Proverbios 4:23",
+    "fecha": "2026-03-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 54,
+    "texto": "Gustad, y ved que es bueno el Señor.",
+    "autor": "Salmos 34:8",
+    "fecha": "2026-03-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 55,
+    "texto": "La suave respuesta quita la ira.",
+    "autor": "Proverbios 15:1",
+    "fecha": "2026-03-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 56,
+    "texto": "Porque para Dios nada es imposible.",
+    "autor": "Lucas 1:37",
+    "fecha": "2026-03-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 57,
+    "texto": "Si puedes creer, al que cree todo le es posible.",
+    "autor": "Marcos 9:23",
+    "fecha": "2026-03-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 58,
+    "texto": "El Señor guardará tu salida y tu entrada desde ahora y para siempre.",
+    "autor": "Salmos 121:8",
+    "fecha": "2026-03-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 59,
+    "texto": "Fiel es Dios, por el cual fuisteis llamados a la comunión con su Hijo.",
+    "autor": "1 Corintios 1:9",
+    "fecha": "2026-03-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 60,
+    "texto": "Estad quietos, y conoced que yo soy Dios.",
+    "autor": "Salmos 46:10",
+    "fecha": "2026-03-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 61,
+    "texto": "Cristo en vosotros, la esperanza de gloria.",
+    "autor": "Colosenses 1:27",
+    "fecha": "2026-03-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 62,
+    "texto": "Crea en mí, oh Dios, un corazón limpio.",
+    "autor": "Salmos 51:10",
+    "fecha": "2026-03-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 63,
+    "texto": "Cantad al Señor, porque ha hecho cosas magníficas.",
+    "autor": "Isaías 12:5",
+    "fecha": "2026-03-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 64,
+    "texto": "Pon tu delicia en el Señor, y él te dará las peticiones de tu corazón.",
+    "autor": "Salmos 37:4",
+    "fecha": "2026-03-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 65,
+    "texto": "Someteos, pues, a Dios; resistid al diablo, y huirá de vosotros.",
+    "autor": "Santiago 4:7",
+    "fecha": "2026-03-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 66,
+    "texto": "Acerquémonos, pues, confiadamente al trono de la gracia.",
+    "autor": "Hebreos 4:16",
+    "fecha": "2026-03-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 67,
+    "texto": "En paz me acostaré, y asimismo dormiré; porque solo tú, Señor, me haces vivir confiado.",
+    "autor": "Salmos 4:8",
+    "fecha": "2026-03-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 68,
+    "texto": "El que encubre sus pecados no prosperará; mas el que los confiesa y se aparta alcanzará misericordia.",
+    "autor": "Proverbios 28:13",
+    "fecha": "2026-03-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 69,
+    "texto": "Bienaventurados los de limpio corazón, porque ellos verán a Dios.",
+    "autor": "Mateo 5:8",
+    "fecha": "2026-03-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 70,
+    "texto": "Yo soy el camino, y la verdad, y la vida.",
+    "autor": "Juan 14:6",
+    "fecha": "2026-03-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 71,
+    "texto": "La bendición del Señor es la que enriquece, y no añade tristeza con ella.",
+    "autor": "Proverbios 10:22",
+    "fecha": "2026-03-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 72,
+    "texto": "No te dejes vencer por el mal, sino vence con el bien el mal.",
+    "autor": "Romanos 12:21",
+    "fecha": "2026-03-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 73,
+    "texto": "Pedid y recibiréis, para que vuestro gozo sea cumplido.",
+    "autor": "Juan 16:24",
+    "fecha": "2026-03-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 74,
+    "texto": "Señor, tú has sido nuestro refugio de generación en generación.",
+    "autor": "Salmos 90:1",
+    "fecha": "2026-03-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 75,
+    "texto": "Gracia y paz os sean multiplicadas en el conocimiento de Dios.",
+    "autor": "2 Pedro 1:2",
+    "fecha": "2026-03-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 76,
+    "texto": "Pero fiel es el Señor, que os afirmará y guardará del mal.",
+    "autor": "2 Tesalonicenses 3:3",
+    "fecha": "2026-03-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 77,
+    "texto": "Te alabaré, oh Señor, con todo mi corazón.",
+    "autor": "Salmos 9:1",
+    "fecha": "2026-03-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 78,
+    "texto": "A cualquiera que me pida, le daré.",
+    "autor": "Lucas 11:10",
+    "fecha": "2026-03-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 79,
+    "texto": "Jehová es bueno, para siempre es su misericordia.",
+    "autor": "Salmos 100:5",
+    "fecha": "2026-03-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 80,
+    "texto": "Cristo resucitó de los muertos.",
+    "autor": "1 Corintios 15:20",
+    "fecha": "2026-04-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 81,
+    "texto": "En ti confiarán los que conocen tu nombre.",
+    "autor": "Salmos 9:10",
+    "fecha": "2026-04-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 82,
+    "texto": "Alabad al Señor, porque él es bueno.",
+    "autor": "Salmos 136:1",
+    "fecha": "2026-04-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 83,
+    "texto": "Dios es nuestro refugio y nuestra fuerza.",
+    "autor": "Salmos 46:1",
+    "fecha": "2026-04-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 84,
+    "texto": "Bienaventurados los que procuran la paz.",
+    "autor": "Mateo 5:9",
+    "fecha": "2026-04-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 85,
+    "texto": "No temáis, manada pequeña, porque a vuestro Padre le ha placido daros el reino.",
+    "autor": "Lucas 12:32",
+    "fecha": "2026-04-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 86,
+    "texto": "Confía en el Señor, y haz el bien.",
+    "autor": "Salmos 37:3",
+    "fecha": "2026-04-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 87,
+    "texto": "Guárdame como a la niña de tus ojos.",
+    "autor": "Salmos 17:8",
+    "fecha": "2026-04-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 88,
+    "texto": "Vengan a mí los que están cansados, y yo los haré descansar.",
+    "autor": "Mateo 11:28",
+    "fecha": "2026-04-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 89,
+    "texto": "Tu palabra es verdad.",
+    "autor": "Juan 17:17",
+    "fecha": "2026-04-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 90,
+    "texto": "Bendito el que viene en el nombre del Señor.",
+    "autor": "Mateo 21:9",
+    "fecha": "2026-04-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 91,
+    "texto": "Cree en el Señor Jesucristo, y serás salvo.",
+    "autor": "Hechos 16:31",
+    "fecha": "2026-04-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 92,
+    "texto": "Tengan fe en Dios.",
+    "autor": "Marcos 11:22",
+    "fecha": "2026-04-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 93,
+    "texto": "El Señor es mi luz.",
+    "autor": "Salmos 27:1",
+    "fecha": "2026-04-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 94,
+    "texto": "Él cuida de ustedes.",
+    "autor": "1 Pedro 5:7",
+    "fecha": "2026-04-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 95,
+    "texto": "Demos gracias a Dios.",
+    "autor": "1 Corintios 15:57",
+    "fecha": "2026-04-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 96,
+    "texto": "Dios es amor.",
+    "autor": "1 Juan 4:8",
+    "fecha": "2026-04-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 97,
+    "texto": "Él nos amó primero.",
+    "autor": "1 Juan 4:19",
+    "fecha": "2026-04-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 98,
+    "texto": "Busquen lo bueno.",
+    "autor": "Amós 5:14",
+    "fecha": "2026-04-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 99,
+    "texto": "Hagan todo con amor.",
+    "autor": "1 Corintios 16:14",
+    "fecha": "2026-04-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 100,
+    "texto": "Sean valientes.",
+    "autor": "Salmos 31:24",
+    "fecha": "2026-04-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 101,
+    "texto": "Su amor es para siempre.",
+    "autor": "Salmos 136:1",
+    "fecha": "2026-04-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 102,
+    "texto": "Alégrense en el Señor.",
+    "autor": "Filipenses 4:4",
+    "fecha": "2026-04-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 103,
+    "texto": "Su fidelidad es grande.",
+    "autor": "Lamentaciones 3:23",
+    "fecha": "2026-04-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 104,
+    "texto": "Sigan el camino de Dios.",
+    "autor": "Deuteronomio 5:33",
+    "fecha": "2026-04-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 105,
+    "texto": "Él nos da la paz.",
+    "autor": "Juan 14:27",
+    "fecha": "2026-04-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 106,
+    "texto": "Caminen en amor.",
+    "autor": "Efesios 5:2",
+    "fecha": "2026-04-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 107,
+    "texto": "Dios es nuestra esperanza.",
+    "autor": "Salmos 62:5",
+    "fecha": "2026-04-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 108,
+    "texto": "Su palabra es luz.",
+    "autor": "Salmos 119:105",
+    "fecha": "2026-04-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 109,
+    "texto": "Él es fiel.",
+    "autor": "Hebreos 10:23",
+    "fecha": "2026-04-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 110,
+    "texto": "Den gracias siempre.",
+    "autor": "Efesios 5:20",
+    "fecha": "2026-05-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 111,
+    "texto": "Dios nos bendice.",
+    "autor": "Salmos 67:6",
+    "fecha": "2026-05-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 112,
+    "texto": "La paz de Dios.",
+    "autor": "Filipenses 4:7",
+    "fecha": "2026-05-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 113,
+    "texto": "Él es mi roca.",
+    "autor": "Salmos 18:2",
+    "fecha": "2026-05-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 114,
+    "texto": "Su bondad es infinita.",
+    "autor": "Salmos 31:19",
+    "fecha": "2026-05-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 115,
+    "texto": "Confíen en el Señor siempre.",
+    "autor": "Isaías 26:4",
+    "fecha": "2026-05-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 116,
+    "texto": "Él sana los corazones.",
+    "autor": "Salmos 147:3",
+    "fecha": "2026-05-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 117,
+    "texto": "Sean amables.",
+    "autor": "Efesios 4:32",
+    "fecha": "2026-05-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 118,
+    "texto": "Dios es mi fuerza.",
+    "autor": "Habacuc 3:19",
+    "fecha": "2026-05-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 119,
+    "texto": "Él nos guía.",
+    "autor": "Salmos 48:14",
+    "fecha": "2026-05-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 120,
+    "texto": "Tengan gozo.",
+    "autor": "1 Tesalonicenses 5:16",
+    "fecha": "2026-05-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 121,
+    "texto": "Sean pacientes.",
+    "autor": "Santiago 5:7",
+    "fecha": "2026-05-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 122,
+    "texto": "Su misericordia es nueva.",
+    "autor": "Lamentaciones 3:22",
+    "fecha": "2026-05-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 123,
+    "texto": "Él es el Salvador.",
+    "autor": "1 Juan 4:14",
+    "fecha": "2026-05-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 124,
+    "texto": "Confíen en su promesa.",
+    "autor": "2 Pedro 3:9",
+    "fecha": "2026-05-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 125,
+    "texto": "Él nos escucha.",
+    "autor": "Salmos 34:17",
+    "fecha": "2026-05-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 126,
+    "texto": "La verdad nos libera.",
+    "autor": "Juan 8:32",
+    "fecha": "2026-05-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 127,
+    "texto": "Dios es bueno.",
+    "autor": "Salmos 145:9",
+    "fecha": "2026-05-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 128,
+    "texto": "Sigan la paz.",
+    "autor": "Hebreos 12:14",
+    "fecha": "2026-05-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 129,
+    "texto": "Él es la resurrección.",
+    "autor": "Juan 11:25",
+    "fecha": "2026-05-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 130,
+    "texto": "Amen a su prójimo.",
+    "autor": "Mateo 22:39",
+    "fecha": "2026-05-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 131,
+    "texto": "Dios nos da vida.",
+    "autor": "Juan 10:10",
+    "fecha": "2026-05-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 132,
+    "texto": "Él es nuestra ayuda.",
+    "autor": "Hebreos 13:6",
+    "fecha": "2026-05-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 133,
+    "texto": "Busquen la justicia.",
+    "autor": "Sofonías 2:3",
+    "fecha": "2026-05-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 134,
+    "texto": "Sean humildes.",
+    "autor": "Efesios 4:2",
+    "fecha": "2026-05-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 135,
+    "texto": "Dios es eterno.",
+    "autor": "Salmos 90:2",
+    "fecha": "2026-05-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 136,
+    "texto": "Él proveerá.",
+    "autor": "Filipenses 4:19",
+    "fecha": "2026-05-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 137,
+    "texto": "Tengan compasión.",
+    "autor": "Colosenses 3:12",
+    "fecha": "2026-05-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 138,
+    "texto": "Su gracia basta.",
+    "autor": "2 Corintios 12:9",
+    "fecha": "2026-05-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 139,
+    "texto": "Él es el Alfa.",
+    "autor": "Apocalipsis 22:13",
+    "fecha": "2026-05-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 140,
+    "texto": "Vivan en paz.",
+    "autor": "2 Corintios 13:11",
+    "fecha": "2026-05-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 141,
+    "texto": "El Señor es mi roca y mi fortaleza.",
+    "autor": "Salmos 18:2",
+    "fecha": "2026-06-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 142,
+    "texto": "Andad en el Espíritu.",
+    "autor": "Gálatas 5:16",
+    "fecha": "2026-06-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 143,
+    "texto": "Tu fidelidad es para siempre.",
+    "autor": "Salmos 117:2",
+    "fecha": "2026-06-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 144,
+    "texto": "Dios es el que me ciñe de poder.",
+    "autor": "Salmos 18:32",
+    "fecha": "2026-06-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 145,
+    "texto": "Cosas grandes ha hecho el Señor con nosotros.",
+    "autor": "Salmos 126:3",
+    "fecha": "2026-06-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 146,
+    "texto": "La esperanza no avergüenza.",
+    "autor": "Romanos 5:5",
+    "fecha": "2026-06-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 147,
+    "texto": "El Señor es mi luz y mi salvación.",
+    "autor": "Salmos 27:1",
+    "fecha": "2026-06-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 148,
+    "texto": "Fiel es el que os llama.",
+    "autor": "1 Tesalonicenses 5:24",
+    "fecha": "2026-06-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 149,
+    "texto": "Sigan la justicia y la misericordia.",
+    "autor": "Proverbios 21:21",
+    "fecha": "2026-06-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 150,
+    "texto": "Dios es escudo a los que en él esperan.",
+    "autor": "Proverbios 30:5",
+    "fecha": "2026-06-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 151,
+    "texto": "La paz de Dios gobierne en vuestros corazones.",
+    "autor": "Colosenses 3:15",
+    "fecha": "2026-06-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 152,
+    "texto": "Sean firmes y constantes.",
+    "autor": "1 Corintios 15:58",
+    "fecha": "2026-06-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 153,
+    "texto": "Vivan en amor, como Cristo nos amó.",
+    "autor": "Efesios 5:2",
+    "fecha": "2026-06-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 154,
+    "texto": "Tu misericordia es mejor que la vida.",
+    "autor": "Salmos 63:3",
+    "fecha": "2026-06-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 155,
+    "texto": "Dios proveerá para todas vuestras necesidades.",
+    "autor": "Filipenses 4:19",
+    "fecha": "2026-06-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 156,
+    "texto": "El Señor cumplirá su propósito en mí.",
+    "autor": "Salmos 138:8",
+    "fecha": "2026-06-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 157,
+    "texto": "Hagan todo para la gloria de Dios.",
+    "autor": "1 Corintios 10:31",
+    "fecha": "2026-06-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 158,
+    "texto": "Su bondad me seguirá todos los días.",
+    "autor": "Salmos 23:6",
+    "fecha": "2026-06-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 159,
+    "texto": "Sean transformados mediante la renovación de su mente.",
+    "autor": "Romanos 12:2",
+    "fecha": "2026-06-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 160,
+    "texto": "Dios nos dio espíritu de poder, amor y dominio propio.",
+    "autor": "2 Timoteo 1:7",
+    "fecha": "2026-06-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 161,
+    "texto": "El Señor es bueno para con los que en él esperan.",
+    "autor": "Lamentaciones 3:25",
+    "fecha": "2026-06-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 162,
+    "texto": "Canten al Señor un cántico nuevo.",
+    "autor": "Salmos 96:1",
+    "fecha": "2026-06-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 163,
+    "texto": "La alegría del corazón es vida para el hombre.",
+    "autor": "Eclesiástico 30:22",
+    "fecha": "2026-06-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 164,
+    "texto": "Jehová es mi fortaleza y mi escudo.",
+    "autor": "Salmos 28:7",
+    "fecha": "2026-06-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 165,
+    "texto": "El Señor es fiel en todas sus palabras.",
+    "autor": "Salmos 145:13",
+    "fecha": "2026-06-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 166,
+    "texto": "Sean hacedores de la palabra.",
+    "autor": "Santiago 1:22",
+    "fecha": "2026-06-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 167,
+    "texto": "Confíen en el Señor perpetuamente.",
+    "autor": "Isaías 26:4",
+    "fecha": "2026-06-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 168,
+    "texto": "Dios es el que justifica.",
+    "autor": "Romanos 8:33",
+    "fecha": "2026-06-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 169,
+    "texto": "Su favor dura toda la vida.",
+    "autor": "Salmos 30:5",
+    "fecha": "2026-06-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 170,
+    "texto": "Sean agradecidos.",
+    "autor": "Colosenses 3:15",
+    "fecha": "2026-06-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 171,
+    "texto": "El Señor es nuestra sombra a nuestra mano derecha.",
+    "autor": "Salmos 121:5",
+    "fecha": "2026-07-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 172,
+    "texto": "Todo lo que respira alabe al Señor.",
+    "autor": "Salmos 150:6",
+    "fecha": "2026-07-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 173,
+    "texto": "Dios es espíritu.",
+    "autor": "Juan 4:24",
+    "fecha": "2026-07-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 174,
+    "texto": "La palabra del Señor permanece para siempre.",
+    "autor": "1 Pedro 1:25",
+    "fecha": "2026-07-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 175,
+    "texto": "Sean santos en toda vuestra manera de vivir.",
+    "autor": "1 Pedro 1:15",
+    "fecha": "2026-07-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 176,
+    "texto": "El Señor da gracia y gloria.",
+    "autor": "Salmos 84:11",
+    "fecha": "2026-07-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 177,
+    "texto": "Guarda mi ley como la niña de tus ojos.",
+    "autor": "Proverbios 7:2",
+    "fecha": "2026-07-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 178,
+    "texto": "Sigan la paz con todos.",
+    "autor": "Hebreos 12:14",
+    "fecha": "2026-07-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 179,
+    "texto": "Cristo es nuestra paz.",
+    "autor": "Efesios 2:14",
+    "fecha": "2026-07-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 180,
+    "texto": "Sean de un mismo ánimo.",
+    "autor": "Filipenses 2:2",
+    "fecha": "2026-07-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 181,
+    "texto": "Tengan sal en vosotros mismos.",
+    "autor": "Marcos 9:50",
+    "fecha": "2026-07-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 182,
+    "texto": "Vivan en paz los unos con los otros.",
+    "autor": "1 Tesalonicenses 5:13",
+    "fecha": "2026-07-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 183,
+    "texto": "No se cansen de hacer el bien.",
+    "autor": "Gálatas 6:9",
+    "fecha": "2026-07-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 184,
+    "texto": "Dios exalta a los humildes.",
+    "autor": "Santiago 4:10",
+    "fecha": "2026-07-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 185,
+    "texto": "Su luz resplandece en las tinieblas.",
+    "autor": "Juan 1:5",
+    "fecha": "2026-07-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 186,
+    "texto": "Él es el Señor de señores.",
+    "autor": "Apocalipsis 19:16",
+    "fecha": "2026-07-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 187,
+    "texto": "Dios es luz y no hay ningunas tinieblas en él.",
+    "autor": "1 Juan 1:5",
+    "fecha": "2026-07-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 188,
+    "texto": "El fruto del Espíritu es amor.",
+    "autor": "Gálatas 5:22",
+    "fecha": "2026-07-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 189,
+    "texto": "Sean bondadosos unos con otros.",
+    "autor": "Efesios 4:32",
+    "fecha": "2026-07-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 190,
+    "texto": "La fe es la certeza de lo que se espera.",
+    "autor": "Hebreos 11:1",
+    "fecha": "2026-07-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 191,
+    "texto": "Por la fe entendemos haber sido constituido el universo.",
+    "autor": "Hebreos 11:3",
+    "fecha": "2026-07-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 192,
+    "texto": "Dios es fiel en sus promesas.",
+    "autor": "Hebreos 10:23",
+    "fecha": "2026-07-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 193,
+    "texto": "Amen a sus enemigos.",
+    "autor": "Mateo 5:44",
+    "fecha": "2026-07-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 194,
+    "texto": "No juzguéis para que no seáis juzgados.",
+    "autor": "Mateo 7:1",
+    "fecha": "2026-07-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 195,
+    "texto": "El que pide recibe.",
+    "autor": "Mateo 7:8",
+    "fecha": "2026-07-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 196,
+    "texto": "Ustedes son la luz del mundo.",
+    "autor": "Mateo 5:14",
+    "fecha": "2026-07-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 197,
+    "texto": "Su luz brille delante de los hombres.",
+    "autor": "Mateo 5:16",
+    "fecha": "2026-07-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 198,
+    "texto": "Al que te pida, dale.",
+    "autor": "Mateo 5:42",
+    "fecha": "2026-07-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 199,
+    "texto": "Perdónanos nuestras deudas.",
+    "autor": "Mateo 6:12",
+    "fecha": "2026-07-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 200,
+    "texto": "No se preocupen por el mañana.",
+    "autor": "Mateo 6:34",
+    "fecha": "2026-07-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 201,
+    "texto": "Busquen y hallarán.",
+    "autor": "Mateo 7:7",
+    "fecha": "2026-07-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 202,
+    "texto": "Todo es posible para Dios.",
+    "autor": "Mateo 19:26",
+    "fecha": "2026-08-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 203,
+    "texto": "El Señor es compasivo y misericordioso.",
+    "autor": "Santiago 5:11",
+    "fecha": "2026-08-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 204,
+    "texto": "Alaben al Señor todas las naciones.",
+    "autor": "Salmos 117:1",
+    "fecha": "2026-08-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 205,
+    "texto": "La bondad del Señor permanece para siempre.",
+    "autor": "Salmos 103:17",
+    "fecha": "2026-08-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 206,
+    "texto": "Sean agradecidos en todas las circunstancias.",
+    "autor": "1 Tesalonicenses 5:18",
+    "fecha": "2026-08-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 207,
+    "texto": "Dios es nuestra ayuda.",
+    "autor": "Salmos 115:9",
+    "fecha": "2026-08-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 208,
+    "texto": "La paz de Dios sobrepasa todo entendimiento.",
+    "autor": "Filipenses 4:7",
+    "fecha": "2026-08-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 209,
+    "texto": "Manténganse firmes en la fe.",
+    "autor": "1 Corintios 16:13",
+    "fecha": "2026-08-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 210,
+    "texto": "Ustedes son el templo de Dios.",
+    "autor": "1 Corintios 3:16",
+    "fecha": "2026-08-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 211,
+    "texto": "Dios nos amó en Cristo.",
+    "autor": "Efesios 4:32",
+    "fecha": "2026-08-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 212,
+    "texto": "Caminen en la luz.",
+    "autor": "1 Juan 1:7",
+    "fecha": "2026-08-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 213,
+    "texto": "Sean llenos del Espíritu.",
+    "autor": "Efesios 5:18",
+    "fecha": "2026-08-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 214,
+    "texto": "El amor es el vínculo de la perfección.",
+    "autor": "Colosenses 3:14",
+    "fecha": "2026-08-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 215,
+    "texto": "Sean misericordiosos.",
+    "autor": "Lucas 6:36",
+    "fecha": "2026-08-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 216,
+    "texto": "La palabra de Dios vive para siempre.",
+    "autor": "Isaías 40:8",
+    "fecha": "2026-08-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 217,
+    "texto": "Dios es mi ayudador.",
+    "autor": "Salmos 54:4",
+    "fecha": "2026-08-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 218,
+    "texto": "Confíen en su nombre.",
+    "autor": "Salmos 33:21",
+    "fecha": "2026-08-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 219,
+    "texto": "Él es nuestro Dios por siempre.",
+    "autor": "Salmos 48:14",
+    "fecha": "2026-08-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 220,
+    "texto": "Sean constantes en la oración.",
+    "autor": "Romanos 12:12",
+    "fecha": "2026-08-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 221,
+    "texto": "Su gracia sea con ustedes.",
+    "autor": "Gálatas 6:18",
+    "fecha": "2026-08-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 222,
+    "texto": "Alaben al Dios del cielo.",
+    "autor": "Salmos 136:26",
+    "fecha": "2026-08-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 223,
+    "texto": "Dios nos da la victoria.",
+    "autor": "1 Corintios 15:57",
+    "fecha": "2026-08-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 224,
+    "texto": "Jehová es mi pastor.",
+    "autor": "Salmos 23:1",
+    "fecha": "2026-08-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 225,
+    "texto": "Él restaura mi alma.",
+    "autor": "Salmos 23:3",
+    "fecha": "2026-08-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 226,
+    "texto": "Tu vara y tu cayado me infundirán aliento.",
+    "autor": "Salmos 23:4",
+    "fecha": "2026-08-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 227,
+    "texto": "Aderezas mesa delante de mí.",
+    "autor": "Salmos 23:5",
+    "fecha": "2026-08-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 228,
+    "texto": "Unges mi cabeza con aceite.",
+    "autor": "Salmos 23:5",
+    "fecha": "2026-08-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 229,
+    "texto": "Mi copa está rebosando.",
+    "autor": "Salmos 23:5",
+    "fecha": "2026-08-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 230,
+    "texto": "En la casa de Jehová moraré.",
+    "autor": "Salmos 23:6",
+    "fecha": "2026-08-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 231,
+    "texto": "El Señor es mi fortaleza.",
+    "autor": "Salmos 28:7",
+    "fecha": "2026-08-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 232,
+    "texto": "Mi corazón se regocijó.",
+    "autor": "Salmos 28:7",
+    "fecha": "2026-08-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 233,
+    "texto": "Canten al Señor, habitantes de toda la tierra.",
+    "autor": "Salmos 100:1",
+    "fecha": "2026-09-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 234,
+    "texto": "Sirvan al Señor con alegría.",
+    "autor": "Salmos 100:2",
+    "fecha": "2026-09-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 235,
+    "texto": "Reconozcan que el Señor es Dios.",
+    "autor": "Salmos 100:3",
+    "fecha": "2026-09-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 236,
+    "texto": "Entren por sus puertas con acción de gracias.",
+    "autor": "Salmos 100:4",
+    "fecha": "2026-09-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 237,
+    "texto": "Alaben su nombre.",
+    "autor": "Salmos 100:4",
+    "fecha": "2026-09-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 238,
+    "texto": "Porque el Señor es bueno.",
+    "autor": "Salmos 100:5",
+    "fecha": "2026-09-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 239,
+    "texto": "Para siempre es su misericordia.",
+    "autor": "Salmos 100:5",
+    "fecha": "2026-09-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 240,
+    "texto": "Su verdad permanece por todas las generaciones.",
+    "autor": "Salmos 100:5",
+    "fecha": "2026-09-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 241,
+    "texto": "Alabaré al Señor mientras yo viva.",
+    "autor": "Salmos 146:2",
+    "fecha": "2026-09-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 242,
+    "texto": "No confíen en los príncipes de este mundo.",
+    "autor": "Salmos 146:3",
+    "fecha": "2026-09-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 243,
+    "texto": "Bienaventurado aquel cuyo ayudador es el Dios de Jacob.",
+    "autor": "Salmos 146:5",
+    "fecha": "2026-09-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 244,
+    "texto": "Él hizo los cielos y la tierra.",
+    "autor": "Salmos 146:6",
+    "fecha": "2026-09-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 245,
+    "texto": "El Señor guarda la verdad para siempre.",
+    "autor": "Salmos 146:6",
+    "fecha": "2026-09-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 246,
+    "texto": "Él da pan a los hambrientos.",
+    "autor": "Salmos 146:7",
+    "fecha": "2026-09-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 247,
+    "texto": "El Señor liberta a los cautivos.",
+    "autor": "Salmos 146:7",
+    "fecha": "2026-09-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 248,
+    "texto": "El Señor abre los ojos a los ciegos.",
+    "autor": "Salmos 146:8",
+    "fecha": "2026-09-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 249,
+    "texto": "El Señor ama a los justos.",
+    "autor": "Salmos 146:8",
+    "fecha": "2026-09-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 250,
+    "texto": "Reinará el Señor para siempre.",
+    "autor": "Salmos 146:10",
+    "fecha": "2026-09-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 251,
+    "texto": "Bueno es cantar salmos a nuestro Dios.",
+    "autor": "Salmos 147:1",
+    "fecha": "2026-09-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 252,
+    "texto": "Él sana a los quebrantados de corazón.",
+    "autor": "Salmos 147:3",
+    "fecha": "2026-09-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 253,
+    "texto": "Grande es el Señor nuestro, y de mucho poder.",
+    "autor": "Salmos 147:5",
+    "fecha": "2026-09-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 254,
+    "texto": "Su entendimiento es infinito.",
+    "autor": "Salmos 147:5",
+    "fecha": "2026-09-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 255,
+    "texto": "Canten al Señor con acción de gracias.",
+    "autor": "Salmos 147:7",
+    "fecha": "2026-09-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 256,
+    "texto": "Él prepara la lluvia para la tierra.",
+    "autor": "Salmos 147:8",
+    "fecha": "2026-09-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 257,
+    "texto": "Él hace a los montes producir hierba.",
+    "autor": "Salmos 147:8",
+    "fecha": "2026-09-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 258,
+    "texto": "El Señor se complace en los que le temen.",
+    "autor": "Salmos 147:11",
+    "fecha": "2026-09-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 259,
+    "texto": "Él fortalece los cerrojos de tus puertas.",
+    "autor": "Salmos 147:13",
+    "fecha": "2026-09-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 260,
+    "texto": "Él bendice a tus hijos dentro de ti.",
+    "autor": "Salmos 147:13",
+    "fecha": "2026-09-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 261,
+    "texto": "Él pone en tus fronteras la paz.",
+    "autor": "Salmos 147:14",
+    "fecha": "2026-09-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 262,
+    "texto": "Él envía su palabra a la tierra.",
+    "autor": "Salmos 147:15",
+    "fecha": "2026-09-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 263,
+    "texto": "Alaben al Señor desde los cielos.",
+    "autor": "Salmos 148:1",
+    "fecha": "2026-10-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 264,
+    "texto": "Alábenle, sol y luna.",
+    "autor": "Salmos 148:3",
+    "fecha": "2026-10-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 265,
+    "texto": "Alaben el nombre del Señor.",
+    "autor": "Salmos 148:5",
+    "fecha": "2026-10-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 266,
+    "texto": "Él mandó, y fueron creados.",
+    "autor": "Salmos 148:5",
+    "fecha": "2026-10-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 267,
+    "texto": "Alaben al Señor desde la tierra.",
+    "autor": "Salmos 148:7",
+    "fecha": "2026-10-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 268,
+    "texto": "Reyes de la tierra y todos los pueblos.",
+    "autor": "Salmos 148:11",
+    "fecha": "2026-10-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 269,
+    "texto": "Solo su nombre es enaltecido.",
+    "autor": "Salmos 148:13",
+    "fecha": "2026-10-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 270,
+    "texto": "Su gloria es sobre tierra y cielos.",
+    "autor": "Salmos 148:13",
+    "fecha": "2026-10-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 271,
+    "texto": "Alaben su nombre con danza.",
+    "autor": "Salmos 149:3",
+    "fecha": "2026-10-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 272,
+    "texto": "El Señor tiene contentamiento en su pueblo.",
+    "autor": "Salmos 149:4",
+    "fecha": "2026-10-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 273,
+    "texto": "Él hermoseará a los humildes con la salvación.",
+    "autor": "Salmos 149:4",
+    "fecha": "2026-10-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 274,
+    "texto": "Alaben a Dios en su santuario.",
+    "autor": "Salmos 150:1",
+    "fecha": "2026-10-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 275,
+    "texto": "Alábenle por sus proezas.",
+    "autor": "Salmos 150:2",
+    "fecha": "2026-10-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 276,
+    "texto": "Alábenle conforme a la muchedumbre de su grandeza.",
+    "autor": "Salmos 150:2",
+    "fecha": "2026-10-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 277,
+    "texto": "Todo lo que respira alabe al Señor.",
+    "autor": "Salmos 150:6",
+    "fecha": "2026-10-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 278,
+    "texto": "Hijo mío, si recibes mis palabras.",
+    "autor": "Proverbios 2:1",
+    "fecha": "2026-10-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 279,
+    "texto": "Si inclinas tu corazón a la prudencia.",
+    "autor": "Proverbios 2:2",
+    "fecha": "2026-10-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 280,
+    "texto": "Si buscas la sabiduría como a la plata.",
+    "autor": "Proverbios 2:4",
+    "fecha": "2026-10-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 281,
+    "texto": "El Señor da la sabiduría.",
+    "autor": "Proverbios 2:6",
+    "fecha": "2026-10-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 282,
+    "texto": "De su boca nace el conocimiento.",
+    "autor": "Proverbios 2:6",
+    "fecha": "2026-10-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 283,
+    "texto": "Él provee de sana sabiduría a los rectos.",
+    "autor": "Proverbios 2:7",
+    "fecha": "2026-10-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 284,
+    "texto": "Él es escudo a los que caminan rectamente.",
+    "autor": "Proverbios 2:7",
+    "fecha": "2026-10-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 285,
+    "texto": "Él guarda las veredas del juicio.",
+    "autor": "Proverbios 2:8",
+    "fecha": "2026-10-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 286,
+    "texto": "La discreción te guardará.",
+    "autor": "Proverbios 2:11",
+    "fecha": "2026-10-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 287,
+    "texto": "La inteligencia te preservará.",
+    "autor": "Proverbios 2:11",
+    "fecha": "2026-10-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 288,
+    "texto": "Hijo mío, no te olvides de mi ley.",
+    "autor": "Proverbios 3:1",
+    "fecha": "2026-10-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 289,
+    "texto": "Tu corazón guarde mis mandamientos.",
+    "autor": "Proverbios 3:1",
+    "fecha": "2026-10-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 290,
+    "texto": "Nunca se aparten de ti la misericordia y la verdad.",
+    "autor": "Proverbios 3:3",
+    "fecha": "2026-10-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 291,
+    "texto": "Átalas a tu cuello.",
+    "autor": "Proverbios 3:3",
+    "fecha": "2026-10-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 292,
+    "texto": "Escríbelas en la tabla de tu corazón.",
+    "autor": "Proverbios 3:3",
+    "fecha": "2026-10-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 293,
+    "texto": "Hallarás gracia y buena opinión ante Dios.",
+    "autor": "Proverbios 3:4",
+    "fecha": "2026-10-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 294,
+    "texto": "Fíate del Señor de todo tu corazón.",
+    "autor": "Proverbios 3:5",
+    "fecha": "2026-11-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 295,
+    "texto": "No te apoyes en tu propia prudencia.",
+    "autor": "Proverbios 3:5",
+    "fecha": "2026-11-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 296,
+    "texto": "Reconócele en todos tus caminos.",
+    "autor": "Proverbios 3:6",
+    "fecha": "2026-11-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 297,
+    "texto": "Él enderezará tus veredas.",
+    "autor": "Proverbios 3:6",
+    "fecha": "2026-11-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 298,
+    "texto": "No seas sabio en tu propia opinión.",
+    "autor": "Proverbios 3:7",
+    "fecha": "2026-11-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 299,
+    "texto": "Teme al Señor, y apártate del mal.",
+    "autor": "Proverbios 3:7",
+    "fecha": "2026-11-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 300,
+    "texto": "Honra al Señor con tus bienes.",
+    "autor": "Proverbios 3:9",
+    "fecha": "2026-11-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 301,
+    "texto": "No menosprecies la disciplina del Señor.",
+    "autor": "Proverbios 3:11",
+    "fecha": "2026-11-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 302,
+    "texto": "Bienaventurado el hombre que halla la sabiduría.",
+    "autor": "Proverbios 3:13",
+    "fecha": "2026-11-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 303,
+    "texto": "Su ganancia es mejor que la del oro fino.",
+    "autor": "Proverbios 3:14",
+    "fecha": "2026-11-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 304,
+    "texto": "Más preciosa es que las piedras preciosas.",
+    "autor": "Proverbios 3:15",
+    "fecha": "2026-11-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 305,
+    "texto": "Sus caminos son caminos deleitosos.",
+    "autor": "Proverbios 3:17",
+    "fecha": "2026-11-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 306,
+    "texto": "Todas sus veredas son paz.",
+    "autor": "Proverbios 3:17",
+    "fecha": "2026-11-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 307,
+    "texto": "Ella es árbol de vida a los que de ella echan mano.",
+    "autor": "Proverbios 3:18",
+    "fecha": "2026-11-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 308,
+    "texto": "El Señor con sabiduría fundó la tierra.",
+    "autor": "Proverbios 3:19",
+    "fecha": "2026-11-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 310,
+    "texto": "Afirmó los cielos con inteligencia.",
+    "autor": "Proverbios 3:19",
+    "fecha": "2026-11-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 311,
+    "texto": "Hijo mío, no se aparten estas cosas de tus ojos.",
+    "autor": "Proverbios 3:21",
+    "fecha": "2026-11-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 312,
+    "texto": "Guarda la prudencia y el consejo.",
+    "autor": "Proverbios 3:21",
+    "fecha": "2026-11-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 313,
+    "texto": "Andarás por tu camino con seguridad.",
+    "autor": "Proverbios 3:23",
+    "fecha": "2026-11-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 314,
+    "texto": "Tu pie no tropezará.",
+    "autor": "Proverbios 3:23",
+    "fecha": "2026-11-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 315,
+    "texto": "Cuando te acuestes, no tendrás temor.",
+    "autor": "Proverbios 3:24",
+    "fecha": "2026-11-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 316,
+    "texto": "Tu sueño será grato.",
+    "autor": "Proverbios 3:24",
+    "fecha": "2026-11-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 317,
+    "texto": "No tendrás temor de pavor repentino.",
+    "autor": "Proverbios 3:25",
+    "fecha": "2026-11-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 318,
+    "texto": "El Señor será tu confianza.",
+    "autor": "Proverbios 3:26",
+    "fecha": "2026-11-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 319,
+    "texto": "Él preservará tu pie de quedar preso.",
+    "autor": "Proverbios 3:26",
+    "fecha": "2026-11-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 320,
+    "texto": "No te niegues a hacer el bien a quien es debido.",
+    "autor": "Proverbios 3:27",
+    "fecha": "2026-11-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 321,
+    "texto": "No digas a tu prójimo: anda y vuelve.",
+    "autor": "Proverbios 3:28",
+    "fecha": "2026-11-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 322,
+    "texto": "No intentes mal contra tu prójimo.",
+    "autor": "Proverbios 3:29",
+    "fecha": "2026-11-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 323,
+    "texto": "No pleitees con alguno sin razón.",
+    "autor": "Proverbios 3:30",
+    "fecha": "2026-11-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 324,
+    "texto": "El Señor bendecirá la morada de los justos.",
+    "autor": "Proverbios 3:33",
+    "fecha": "2026-11-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 325,
+    "texto": "Él dará gracia a los humildes.",
+    "autor": "Proverbios 3:34",
+    "fecha": "2026-12-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 326,
+    "texto": "Los sabios heredarán honra.",
+    "autor": "Proverbios 3:35",
+    "fecha": "2026-12-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 327,
+    "texto": "Oigan, hijos, la enseñanza de un padre.",
+    "autor": "Proverbios 4:1",
+    "fecha": "2026-12-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 328,
+    "texto": "Estén atentos para que conozcan cordura.",
+    "autor": "Proverbios 4:1",
+    "fecha": "2026-12-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 329,
+    "texto": "Yo les doy buena enseñanza.",
+    "autor": "Proverbios 4:2",
+    "fecha": "2026-12-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 330,
+    "texto": "No desamparen mi ley.",
+    "autor": "Proverbios 4:2",
+    "fecha": "2026-12-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 331,
+    "texto": "Retén mis razones en tu corazón.",
+    "autor": "Proverbios 4:4",
+    "fecha": "2026-12-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 332,
+    "texto": "Guarda mis mandamientos, y vivirás.",
+    "autor": "Proverbios 4:4",
+    "fecha": "2026-12-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 333,
+    "texto": "Adquiere sabiduría, adquiere inteligencia.",
+    "autor": "Proverbios 4:5",
+    "fecha": "2026-12-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 334,
+    "texto": "No te olvides ni te apartes de las razones de mi boca.",
+    "autor": "Proverbios 4:5",
+    "fecha": "2026-12-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 335,
+    "texto": "No la dejes, y ella te guardará.",
+    "autor": "Proverbios 4:6",
+    "fecha": "2026-12-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 336,
+    "texto": "Ámala, y te conservará.",
+    "autor": "Proverbios 4:6",
+    "fecha": "2026-12-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 337,
+    "texto": "Sabiduría ante todo; adquiere sabiduría.",
+    "autor": "Proverbios 4:7",
+    "fecha": "2026-12-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 338,
+    "texto": "Sobre todas tus posesiones adquiere inteligencia.",
+    "autor": "Proverbios 4:7",
+    "fecha": "2026-12-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 339,
+    "texto": "Engrandécela, y ella te enaltecerá.",
+    "autor": "Proverbios 4:8",
+    "fecha": "2026-12-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 340,
+    "texto": "Ella te honrará, cuando tú la hayas abrazado.",
+    "autor": "Proverbios 4:8",
+    "fecha": "2026-12-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 341,
+    "texto": "Adorno de gracia dará a tu cabeza.",
+    "autor": "Proverbios 4:9",
+    "fecha": "2026-12-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 342,
+    "texto": "Corona de hermosura te entregará.",
+    "autor": "Proverbios 4:9",
+    "fecha": "2026-12-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 343,
+    "texto": "Oye, hijo mío, y recibe mis razones.",
+    "autor": "Proverbios 4:10",
+    "fecha": "2026-12-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 344,
+    "texto": "Se te multiplicarán años de vida.",
+    "autor": "Proverbios 4:10",
+    "fecha": "2026-12-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 345,
+    "texto": "Por el camino de la sabiduría te he encaminado.",
+    "autor": "Proverbios 4:11",
+    "fecha": "2026-12-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 346,
+    "texto": "Por veredas derechas te he hecho andar.",
+    "autor": "Proverbios 4:11",
+    "fecha": "2026-12-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 347,
+    "texto": "Cuando anduvieres, no se estrecharán tus pasos.",
+    "autor": "Proverbios 4:12",
+    "fecha": "2026-12-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 348,
+    "texto": "Si corrieres, no tropezarás.",
+    "autor": "Proverbios 4:12",
+    "fecha": "2026-12-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 349,
+    "texto": "Retén el consejo, no lo dejes.",
+    "autor": "Proverbios 4:13",
+    "fecha": "2026-12-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 350,
+    "texto": "Guárdalo, porque eso es tu vida.",
+    "autor": "Proverbios 4:13",
+    "fecha": "2026-12-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 351,
+    "texto": "No entres por la vereda de los impíos.",
+    "autor": "Proverbios 4:14",
+    "fecha": "2026-12-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 352,
+    "texto": "Pasa de ella, y apártate.",
+    "autor": "Proverbios 4:15",
+    "fecha": "2026-12-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 353,
+    "texto": "La senda de los justos es como la luz de la aurora.",
+    "autor": "Proverbios 4:18",
+    "fecha": "2026-12-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 354,
+    "texto": "Va en aumento hasta que el día es perfecto.",
+    "autor": "Proverbios 4:18",
+    "fecha": "2026-12-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 355,
+    "texto": "Hijo mío, está atento a mis palabras.",
+    "autor": "Proverbios 4:20",
+    "fecha": "2026-12-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 356,
+    "texto": "No se aparten de tus ojos; guárdalas en medio de tu corazón.",
+    "autor": "Proverbios 4:21",
+    "fecha": "2027-01-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 357,
+    "texto": "Porque son vida a los que las hallan, y medicina a todo su cuerpo.",
+    "autor": "Proverbios 4:22",
+    "fecha": "2027-01-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 358,
+    "texto": "Sobre toda cosa guardada, guarda tu corazón; porque de él mana la vida.",
+    "autor": "Proverbios 4:23",
+    "fecha": "2027-01-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 359,
+    "texto": "Aparta de ti la perversidad de la boca, y aleja de ti la iniquidad de los labios.",
+    "autor": "Proverbios 4:24",
+    "fecha": "2027-01-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 360,
+    "texto": "Tus ojos miren lo recto, y diríjanse tus párpados hacia lo que tienes delante.",
+    "autor": "Proverbios 4:25",
+    "fecha": "2027-01-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 361,
+    "texto": "Examina la senda de tus pies, y todos tus caminos sean rectos.",
+    "autor": "Proverbios 4:26",
+    "fecha": "2027-01-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 362,
+    "texto": "No te desvíes a la derecha ni a la izquierda; aparta tu pie del mal.",
+    "autor": "Proverbios 4:27",
+    "fecha": "2027-01-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 363,
+    "texto": "Hijo mío, está atento a mi sabiduría, y a mi inteligencia inclina tu oído.",
+    "autor": "Proverbios 5:1",
+    "fecha": "2027-01-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 364,
+    "texto": "Para que guardes consejo, y tus labios conserven la ciencia.",
+    "autor": "Proverbios 5:2",
+    "fecha": "2027-01-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 365,
+    "texto": "Bebé el agua de tu misma cisterna, y los raudales de tu propio pozo.",
+    "autor": "Proverbios 5:15",
+    "fecha": "2027-01-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 366,
+    "texto": "Sean vuestros manantiales para ti solo, y no para los extraños contigo.",
+    "autor": "Proverbios 5:17",
+    "fecha": "2027-01-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 367,
+    "texto": "Sea bendito tu manantial, y alégrate con la mujer de tu juventud.",
+    "autor": "Proverbios 5:18",
+    "fecha": "2027-01-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 368,
+    "texto": "Porque los caminos del hombre están ante los ojos del Señor.",
+    "autor": "Proverbios 5:21",
+    "fecha": "2027-01-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 369,
+    "texto": "Hijo mío, guarda el mandamiento de tu padre, y no dejes la enseñanza de tu madre.",
+    "autor": "Proverbios 6:20",
+    "fecha": "2027-01-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 370,
+    "texto": "Te guiarán cuando camines; cuando duermas te guardarán.",
+    "autor": "Proverbios 6:22",
+    "fecha": "2027-01-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 371,
+    "texto": "Hablarán contigo cuando despiertes.",
+    "autor": "Proverbios 6:22",
+    "fecha": "2027-01-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 372,
+    "texto": "Porque el mandamiento es lámpara, y la enseñanza es luz.",
+    "autor": "Proverbios 6:23",
+    "fecha": "2027-01-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 373,
+    "texto": "Camino de vida son las reprensiones que instruyen.",
+    "autor": "Proverbios 6:23",
+    "fecha": "2027-01-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 374,
+    "texto": "Guarda mis razones, y pon en reserva contigo mis mandamientos.",
+    "autor": "Proverbios 7:1",
+    "fecha": "2027-01-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 375,
+    "texto": "Guarda mis mandamientos y vivirás, y mi ley como la niña de tus ojos.",
+    "autor": "Proverbios 7:2",
+    "fecha": "2027-01-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 376,
+    "texto": "Di a la sabiduría: Tú eres mi hermana, y a la inteligencia llama parienta.",
+    "autor": "Proverbios 7:4",
+    "fecha": "2027-01-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 377,
+    "texto": "Oíd, porque hablaré cosas excelentes, y abriré mis labios para cosas rectas.",
+    "autor": "Proverbios 8:6",
+    "fecha": "2027-01-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 378,
+    "texto": "Porque mi boca hablará verdad, y la impiedad abominan mis labios.",
+    "autor": "Proverbios 8:7",
+    "fecha": "2027-01-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 379,
+    "texto": "Recibid mi enseñanza, y no plata; y ciencia antes que el oro escogido.",
+    "autor": "Proverbios 8:10",
+    "fecha": "2027-01-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 380,
+    "texto": "Porque mejor es la sabiduría que las piedras preciosas.",
+    "autor": "Proverbios 8:11",
+    "fecha": "2027-01-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 381,
+    "texto": "Yo, la sabiduría, habito con la discreción.",
+    "autor": "Proverbios 8:12",
+    "fecha": "2027-01-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 382,
+    "texto": "El temor del Señor es aborrecer el mal.",
+    "autor": "Proverbios 8:13",
+    "fecha": "2027-01-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 383,
+    "texto": "Conmigo están las riquezas y la honra; las riquezas duraderas, y la justicia.",
+    "autor": "Proverbios 8:18",
+    "fecha": "2027-01-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 384,
+    "texto": "Mejor es mi fruto que el oro, y que el oro refinado.",
+    "autor": "Proverbios 8:19",
+    "fecha": "2027-01-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 385,
+    "texto": "Por vereda de justicia caminaré, por medio de sendas de juicio.",
+    "autor": "Proverbios 8:20",
+    "fecha": "2027-01-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 386,
+    "texto": "Bienaventurado el hombre que me escucha, velando a mis puertas cada día.",
+    "autor": "Proverbios 8:34",
+    "fecha": "2027-01-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 387,
+    "texto": "Porque el que me halle, hallará la vida, y alcanzará el favor del Señor.",
+    "autor": "Proverbios 8:35",
+    "fecha": "2027-02-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 388,
+    "texto": "Da al sabio, y será más sabio; enseña al justo, y aumentará su saber.",
+    "autor": "Proverbios 9:9",
+    "fecha": "2027-02-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 389,
+    "texto": "El temor del Señor es el principio de la sabiduría.",
+    "autor": "Proverbios 9:10",
+    "fecha": "2027-02-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 390,
+    "texto": "El conocimiento del Santísimo es la inteligencia.",
+    "autor": "Proverbios 9:10",
+    "fecha": "2027-02-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 391,
+    "texto": "Porque por mí se aumentarán tus días, y años de vida se te añadirán.",
+    "autor": "Proverbios 9:11",
+    "fecha": "2027-02-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 392,
+    "texto": "El hijo sabio alegra al padre, pero el hijo necio es tristeza de su madre.",
+    "autor": "Proverbios 10:1",
+    "fecha": "2027-02-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 393,
+    "texto": "Los tesoros de maldad no serán de provecho; mas la justicia libra de muerte.",
+    "autor": "Proverbios 10:2",
+    "fecha": "2027-02-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 394,
+    "texto": "La mano negligente empobrece; mas la mano de los diligentes enriquece.",
+    "autor": "Proverbios 10:4",
+    "fecha": "2027-02-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 395,
+    "texto": "Bendiciones hay sobre la cabeza del justo.",
+    "autor": "Proverbios 10:6",
+    "fecha": "2027-02-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 396,
+    "texto": "La memoria del justo será bendita.",
+    "autor": "Proverbios 10:7",
+    "fecha": "2027-02-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 397,
+    "texto": "El sabio de corazón recibirá los mandamientos.",
+    "autor": "Proverbios 10:8",
+    "fecha": "2027-02-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 398,
+    "texto": "El que camina en integridad camina seguro.",
+    "autor": "Proverbios 10:9",
+    "fecha": "2027-02-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 399,
+    "texto": "Manantial de vida es la boca del justo.",
+    "autor": "Proverbios 10:11",
+    "fecha": "2027-02-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 400,
+    "texto": "El odio despierta rencillas; pero el amor cubrirá todas las faltas.",
+    "autor": "Proverbios 10:12",
+    "fecha": "2027-02-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 401,
+    "texto": "La obra del justo es para vida; mas el fruto del impío es para pecado.",
+    "autor": "Proverbios 10:16",
+    "fecha": "2027-02-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 402,
+    "texto": "Camino a la vida es guardar la instrucción.",
+    "autor": "Proverbios 10:17",
+    "fecha": "2027-02-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 403,
+    "texto": "Plata escogida es la lengua del justo.",
+    "autor": "Proverbios 10:20",
+    "fecha": "2027-02-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 404,
+    "texto": "Los labios del justo apacientan a muchos.",
+    "autor": "Proverbios 10:21",
+    "fecha": "2027-02-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 405,
+    "texto": "La bendición del Señor es la que enriquece, y no añade tristeza con ella.",
+    "autor": "Proverbios 10:22",
+    "fecha": "2027-02-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 406,
+    "texto": "Deseo de los justos es solamente el bien.",
+    "autor": "Proverbios 11:23",
+    "fecha": "2027-02-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 407,
+    "texto": "El camino del Señor es fortaleza al perfecto.",
+    "autor": "Proverbios 10:29",
+    "fecha": "2027-02-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 408,
+    "texto": "El justo no será removido para siempre.",
+    "autor": "Proverbios 10:30",
+    "fecha": "2027-02-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 409,
+    "texto": "La boca del justo destilará sabiduría.",
+    "autor": "Proverbios 10:31",
+    "fecha": "2027-02-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 410,
+    "texto": "Los labios del justo saben hablar lo que agrada.",
+    "autor": "Proverbios 10:32",
+    "fecha": "2027-02-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 411,
+    "texto": "El peso falso es abominación al Señor; mas la pesa cabal le agrada.",
+    "autor": "Proverbios 11:1",
+    "fecha": "2027-02-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 412,
+    "texto": "Cuando viene la soberbia, viene también la deshonra; mas con los humildes está la sabiduría.",
+    "autor": "Proverbios 11:2",
+    "fecha": "2027-02-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 413,
+    "texto": "La integridad de los rectos los encaminará.",
+    "autor": "Proverbios 11:3",
+    "fecha": "2027-02-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 414,
+    "texto": "La justicia de los rectos los librará.",
+    "autor": "Proverbios 11:6",
+    "fecha": "2027-02-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 415,
+    "texto": "Por la bendición de los rectos la ciudad será enaltecida.",
+    "autor": "Proverbios 11:11",
+    "fecha": "2027-03-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 416,
+    "texto": "El que carece de entendimiento menosprecia a su prójimo.",
+    "autor": "Proverbios 11:12",
+    "fecha": "2027-03-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 417,
+    "texto": "En la multitud de consejeros hay seguridad.",
+    "autor": "Proverbios 11:14",
+    "fecha": "2027-03-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 418,
+    "texto": "La mujer agraciada tendrá honra.",
+    "autor": "Proverbios 11:16",
+    "fecha": "2027-03-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 419,
+    "texto": "A su alma hace bien el hombre misericordioso.",
+    "autor": "Proverbios 11:17",
+    "fecha": "2027-03-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 420,
+    "texto": "Como el pensamiento de justicia conduce a la vida.",
+    "autor": "Proverbios 11:19",
+    "fecha": "2027-03-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 421,
+    "texto": "Abominación son al Señor los perversos de corazón.",
+    "autor": "Proverbios 11:20",
+    "fecha": "2027-03-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 422,
+    "texto": "Los perfectos de camino le son agradables.",
+    "autor": "Proverbios 11:20",
+    "fecha": "2027-03-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 423,
+    "texto": "El alma generosa será prosperada.",
+    "autor": "Proverbios 11:25",
+    "fecha": "2027-03-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 424,
+    "texto": "El que saciare, él también será saciado.",
+    "autor": "Proverbios 11:25",
+    "fecha": "2027-03-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 425,
+    "texto": "El que busca el bien buscará favor.",
+    "autor": "Proverbios 11:27",
+    "fecha": "2027-03-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 426,
+    "texto": "El que confía en sus riquezas caerá.",
+    "autor": "Proverbios 11:28",
+    "fecha": "2027-03-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 427,
+    "texto": "Los justos florecerán como la rama.",
+    "autor": "Proverbios 11:28",
+    "fecha": "2027-03-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 428,
+    "texto": "El fruto del justo es árbol de vida.",
+    "autor": "Proverbios 11:30",
+    "fecha": "2027-03-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 429,
+    "texto": "El que gana almas es sabio.",
+    "autor": "Proverbios 11:30",
+    "fecha": "2027-03-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 430,
+    "texto": "El que ama la instrucción ama la sabiduría.",
+    "autor": "Proverbios 12:1",
+    "fecha": "2027-03-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 431,
+    "texto": "El bueno alcanzará el favor del Señor.",
+    "autor": "Proverbios 12:2",
+    "fecha": "2027-03-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 432,
+    "texto": "La raíz de los justos no será movida.",
+    "autor": "Proverbios 12:3",
+    "fecha": "2027-03-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 433,
+    "texto": "La mujer virtuosa es corona de su marido.",
+    "autor": "Proverbios 12:4",
+    "fecha": "2027-03-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 434,
+    "texto": "Los pensamientos de los justos son rectitud.",
+    "autor": "Proverbios 12:5",
+    "fecha": "2027-03-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 435,
+    "texto": "La boca de los rectos los librará.",
+    "autor": "Proverbios 12:6",
+    "fecha": "2027-03-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 436,
+    "texto": "La casa de los justos permanecerá.",
+    "autor": "Proverbios 12:7",
+    "fecha": "2027-03-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 437,
+    "texto": "Según su sabiduría es alabado el hombre.",
+    "autor": "Proverbios 12:8",
+    "fecha": "2027-03-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 438,
+    "texto": "El justo cuida de la vida de su bestia.",
+    "autor": "Proverbios 12:10",
+    "fecha": "2027-03-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 439,
+    "texto": "El que labra su tierra se saciará de pan.",
+    "autor": "Proverbios 12:11",
+    "fecha": "2027-03-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 440,
+    "texto": "El que sigue a los vagos es falto de entendimiento.",
+    "autor": "Proverbios 12:11",
+    "fecha": "2027-03-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 441,
+    "texto": "De la angustia saldrá el justo.",
+    "autor": "Proverbios 12:13",
+    "fecha": "2027-03-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 442,
+    "texto": "El hombre será saciado de bien del fruto de su boca.",
+    "autor": "Proverbios 12:14",
+    "fecha": "2027-03-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 443,
+    "texto": "El camino del necio es derecho en su opinión.",
+    "autor": "Proverbios 12:15",
+    "fecha": "2027-03-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 444,
+    "texto": "El que obedece al consejo es sabio.",
+    "autor": "Proverbios 12:15",
+    "fecha": "2027-03-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 445,
+    "texto": "El prudente oculta la deshonra.",
+    "autor": "Proverbios 12:16",
+    "fecha": "2027-03-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 446,
+    "texto": "El que habla verdad declara justicia.",
+    "autor": "Proverbios 12:17",
+    "fecha": "2027-04-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 447,
+    "texto": "La lengua de los sabios es medicina.",
+    "autor": "Proverbios 12:18",
+    "fecha": "2027-04-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 448,
+    "texto": "El labio veraz permanecerá para siempre.",
+    "autor": "Proverbios 12:19",
+    "fecha": "2027-04-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 449,
+    "texto": "En el corazón de los que aconsejan la paz hay alegría.",
+    "autor": "Proverbios 12:20",
+    "fecha": "2027-04-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 450,
+    "texto": "Ninguna adversidad le acontecerá al justo.",
+    "autor": "Proverbios 12:21",
+    "fecha": "2027-04-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 451,
+    "texto": "Los labios mentirosos son abominación al Señor.",
+    "autor": "Proverbios 12:22",
+    "fecha": "2027-04-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 452,
+    "texto": "Los que hacen verdad son su deleite.",
+    "autor": "Proverbios 12:22",
+    "fecha": "2027-04-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 453,
+    "texto": "La mano de los diligentes señoreará.",
+    "autor": "Proverbios 12:24",
+    "fecha": "2027-04-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 454,
+    "texto": "La congoja en el corazón del hombre lo abate.",
+    "autor": "Proverbios 12:25",
+    "fecha": "2027-04-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 455,
+    "texto": "La buena palabra lo alegra.",
+    "autor": "Proverbios 12:25",
+    "fecha": "2027-04-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 456,
+    "texto": "En el camino de la justicia hay vida.",
+    "autor": "Proverbios 12:28",
+    "fecha": "2027-04-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 457,
+    "texto": "El hijo sabio recibe el consejo del padre.",
+    "autor": "Proverbios 13:1",
+    "fecha": "2027-04-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 458,
+    "texto": "El hombre comerá el bien del fruto de su boca.",
+    "autor": "Proverbios 13:2",
+    "fecha": "2027-04-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 459,
+    "texto": "El que guarda su boca guarda su alma.",
+    "autor": "Proverbios 13:3",
+    "fecha": "2027-04-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 460,
+    "texto": "El alma de los diligentes será prosperada.",
+    "autor": "Proverbios 13:4",
+    "fecha": "2027-04-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 461,
+    "texto": "La justicia guarda al de perfecto camino.",
+    "autor": "Proverbios 13:6",
+    "fecha": "2027-04-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 462,
+    "texto": "La luz de los justos se alegrará.",
+    "autor": "Proverbios 13:9",
+    "fecha": "2027-04-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 463,
+    "texto": "Ciertamente la soberbia concebirá contienda.",
+    "autor": "Proverbios 13:10",
+    "fecha": "2027-04-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 464,
+    "texto": "Mas con los avisados está la sabiduría.",
+    "autor": "Proverbios 13:10",
+    "fecha": "2027-04-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 465,
+    "texto": "Las riquezas de vanidad disminuirán.",
+    "autor": "Proverbios 13:11",
+    "fecha": "2027-04-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 466,
+    "texto": "El que recoge con mano laboriosa las aumenta.",
+    "autor": "Proverbios 13:11",
+    "fecha": "2027-04-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 467,
+    "texto": "La esperanza que se demora es tormento del corazón.",
+    "autor": "Proverbios 13:12",
+    "fecha": "2027-04-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 468,
+    "texto": "Árbol de vida es el deseo cumplido.",
+    "autor": "Proverbios 13:12",
+    "fecha": "2027-04-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 469,
+    "texto": "El que teme el mandamiento será recompensado.",
+    "autor": "Proverbios 13:13",
+    "fecha": "2027-04-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 470,
+    "texto": "La ley del sabio es manantial de vida.",
+    "autor": "Proverbios 13:14",
+    "fecha": "2027-04-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 471,
+    "texto": "El buen entendimiento da gracia.",
+    "autor": "Proverbios 13:15",
+    "fecha": "2027-04-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 472,
+    "texto": "Todo hombre prudente procede con sabiduría.",
+    "autor": "Proverbios 13:16",
+    "fecha": "2027-04-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 473,
+    "texto": "El mensajero fiel es medicina.",
+    "autor": "Proverbios 13:17",
+    "fecha": "2027-04-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 474,
+    "texto": "El que guarda la corrección tendrá honra.",
+    "autor": "Proverbios 13:18",
+    "fecha": "2027-04-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 475,
+    "texto": "El que anda con sabios, sabio será.",
+    "autor": "Proverbios 13:20",
+    "fecha": "2027-04-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 476,
+    "texto": "A los justos les será recompensado el bien.",
+    "autor": "Proverbios 13:21",
+    "fecha": "2027-05-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 477,
+    "texto": "El bueno dejará herederos a los hijos de sus hijos.",
+    "autor": "Proverbios 13:22",
+    "fecha": "2027-05-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 478,
+    "texto": "La riqueza del pecador está guardada para el justo.",
+    "autor": "Proverbios 13:22",
+    "fecha": "2027-05-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 479,
+    "texto": "En el barbecho de los pobres hay mucho pan.",
+    "autor": "Proverbios 13:23",
+    "fecha": "2027-05-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 480,
+    "texto": "El que ama a su hijo lo corrige temprano.",
+    "autor": "Proverbios 13:24",
+    "fecha": "2027-05-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 481,
+    "texto": "El justo come hasta saciar su alma.",
+    "autor": "Proverbios 13:25",
+    "fecha": "2027-05-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 482,
+    "texto": "La mujer sabia edifica su casa.",
+    "autor": "Proverbios 14:1",
+    "fecha": "2027-05-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 483,
+    "texto": "El que camina en su rectitud teme al Señor.",
+    "autor": "Proverbios 14:2",
+    "fecha": "2027-05-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 484,
+    "texto": "Los labios de los sabios los guardarán.",
+    "autor": "Proverbios 14:3",
+    "fecha": "2027-05-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 485,
+    "texto": "Por la fuerza del buey hay abundancia de mies.",
+    "autor": "Proverbios 14:4",
+    "fecha": "2027-05-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 486,
+    "texto": "Al inteligente la ciencia le es fácil.",
+    "autor": "Proverbios 14:6",
+    "fecha": "2027-05-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 487,
+    "texto": "La ciencia del prudente es entender su camino.",
+    "autor": "Proverbios 14:8",
+    "fecha": "2027-05-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 488,
+    "texto": "Entre los rectos hay favor.",
+    "autor": "Proverbios 14:9",
+    "fecha": "2027-05-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 489,
+    "texto": "El corazón conoce la amargura de su alma.",
+    "autor": "Proverbios 14:10",
+    "fecha": "2027-05-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 490,
+    "texto": "La casa de los impíos será asolada.",
+    "autor": "Proverbios 14:11",
+    "fecha": "2027-05-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 491,
+    "texto": "La tienda de los rectos florecerá.",
+    "autor": "Proverbios 14:11",
+    "fecha": "2027-05-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 492,
+    "texto": "Aun en la risa tendrá dolor el corazón.",
+    "autor": "Proverbios 14:13",
+    "fecha": "2027-05-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 493,
+    "texto": "El hombre bueno estará satisfecho de sí mismo.",
+    "autor": "Proverbios 14:14",
+    "fecha": "2027-05-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 494,
+    "texto": "El prudente mira bien sus pasos.",
+    "autor": "Proverbios 14:15",
+    "fecha": "2027-05-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 495,
+    "texto": "El sabio teme y se aparta del mal.",
+    "autor": "Proverbios 14:16",
+    "fecha": "2027-05-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 496,
+    "texto": "Los prudentes se coronarán de sabiduría.",
+    "autor": "Proverbios 14:18",
+    "fecha": "2027-05-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 497,
+    "texto": "Los malos se inclinarán delante de los buenos.",
+    "autor": "Proverbios 14:19",
+    "fecha": "2027-05-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 498,
+    "texto": "El que tiene misericordia de los pobres es bienaventurado.",
+    "autor": "Proverbios 14:21",
+    "fecha": "2027-05-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 499,
+    "texto": "Misericordia y verdad alcanzarán los que piensan el bien.",
+    "autor": "Proverbios 14:22",
+    "fecha": "2027-05-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 500,
+    "texto": "En toda labor hay fruto.",
+    "autor": "Proverbios 14:23",
+    "fecha": "2027-05-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 501,
+    "texto": "Las riquezas de los sabios son su corona.",
+    "autor": "Proverbios 14:24",
+    "fecha": "2027-05-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 502,
+    "texto": "El testigo verdadero libra las almas.",
+    "autor": "Proverbios 14:25",
+    "fecha": "2027-05-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 503,
+    "texto": "En el temor del Señor está la fuerte confianza.",
+    "autor": "Proverbios 14:26",
+    "fecha": "2027-05-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 504,
+    "texto": "El temor del Señor es manantial de vida.",
+    "autor": "Proverbios 14:27",
+    "fecha": "2027-05-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 505,
+    "texto": "El que tarda en airarse es grande de entendimiento.",
+    "autor": "Proverbios 14:29",
+    "fecha": "2027-05-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 506,
+    "texto": "El corazón apacible es vida de la carne.",
+    "autor": "Proverbios 14:30",
+    "fecha": "2027-05-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 507,
+    "texto": "El que oprime al pobre afrenta a su Hacedor; mas el que tiene misericordia del pobre, lo honra.",
+    "autor": "Proverbios 14:31",
+    "fecha": "2027-06-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 508,
+    "texto": "La justicia engrandece a la nación; mas el pecado es afrenta de las naciones.",
+    "autor": "Proverbios 14:34",
+    "fecha": "2027-06-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 509,
+    "texto": "La blanda respuesta quita la ira; mas la palabra áspera hace subir el furor.",
+    "autor": "Proverbios 15:1",
+    "fecha": "2027-06-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 510,
+    "texto": "La lengua de los sabios adornará la sabiduría.",
+    "autor": "Proverbios 15:2",
+    "fecha": "2027-06-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 511,
+    "texto": "Los ojos del Señor están en todo lugar, mirando a los malos y a los buenos.",
+    "autor": "Proverbios 15:3",
+    "fecha": "2027-06-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 512,
+    "texto": "La lengua apacible es árbol de vida.",
+    "autor": "Proverbios 15:4",
+    "fecha": "2027-06-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 513,
+    "texto": "En la casa del justo hay gran provisión.",
+    "autor": "Proverbios 15:6",
+    "fecha": "2027-06-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 514,
+    "texto": "Los labios de los sabios esparcen sabiduría.",
+    "autor": "Proverbios 15:7",
+    "fecha": "2027-06-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 515,
+    "texto": "La oración de los rectos es su gozo.",
+    "autor": "Proverbios 15:8",
+    "fecha": "2027-06-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 516,
+    "texto": "El Señor ama al que sigue la justicia.",
+    "autor": "Proverbios 15:9",
+    "fecha": "2027-06-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 517,
+    "texto": "El corazón alegre hermosea el rostro.",
+    "autor": "Proverbios 15:13",
+    "fecha": "2027-06-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 518,
+    "texto": "El corazón entendido busca la sabiduría.",
+    "autor": "Proverbios 15:14",
+    "fecha": "2027-06-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 519,
+    "texto": "El de corazón alegre tiene un banquete continuo.",
+    "autor": "Proverbios 15:15",
+    "fecha": "2027-06-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 520,
+    "texto": "Mejor es lo poco con el temor del Señor, que el gran tesoro donde hay turbación.",
+    "autor": "Proverbios 15:16",
+    "fecha": "2027-06-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 521,
+    "texto": "El que es tardo para la ira apacigua la contienda.",
+    "autor": "Proverbios 15:18",
+    "fecha": "2027-06-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 522,
+    "texto": "El camino del diligente es como una calzada.",
+    "autor": "Proverbios 15:19",
+    "fecha": "2027-06-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 523,
+    "texto": "Al hombre le es alegría la respuesta de su boca.",
+    "autor": "Proverbios 15:23",
+    "fecha": "2027-06-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 524,
+    "texto": "¡Y la palabra a su tiempo, cuán buena es!",
+    "autor": "Proverbios 15:23",
+    "fecha": "2027-06-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 525,
+    "texto": "El camino de la vida es hacia arriba para el prudente.",
+    "autor": "Proverbios 15:24",
+    "fecha": "2027-06-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 526,
+    "texto": "El Señor afirmará la heredad de la viuda.",
+    "autor": "Proverbios 15:25",
+    "fecha": "2027-06-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 527,
+    "texto": "Las palabras de los limpios son palabras hermosas.",
+    "autor": "Proverbios 15:26",
+    "fecha": "2027-06-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 528,
+    "texto": "El corazón del justo piensa para responder.",
+    "autor": "Proverbios 15:28",
+    "fecha": "2027-06-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 529,
+    "texto": "El Señor está lejos de los impíos; pero él oye la oración de los justos.",
+    "autor": "Proverbios 15:29",
+    "fecha": "2027-06-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 530,
+    "texto": "La luz de los ojos alegra el corazón.",
+    "autor": "Proverbios 15:30",
+    "fecha": "2027-06-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 531,
+    "texto": "La buena nueva conforta los huesos.",
+    "autor": "Proverbios 15:30",
+    "fecha": "2027-06-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 532,
+    "texto": "El oído que escucha la amonestación de vida, entre los sabios morará.",
+    "autor": "Proverbios 15:31",
+    "fecha": "2027-06-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 533,
+    "texto": "El que guarda la corrección adquiere entendimiento.",
+    "autor": "Proverbios 15:32",
+    "fecha": "2027-06-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 534,
+    "texto": "Antes de la honra está la humildad.",
+    "autor": "Proverbios 15:33",
+    "fecha": "2027-06-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 535,
+    "texto": "Del hombre son las disposiciones del corazón; mas del Señor es la respuesta de la lengua.",
+    "autor": "Proverbios 16:1",
+    "fecha": "2027-06-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 536,
+    "texto": "Encomienda al Señor tus obras, y tus pensamientos serán afirmados.",
+    "autor": "Proverbios 16:3",
+    "fecha": "2027-06-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 537,
+    "texto": "Cuando los caminos del hombre son agradables al Señor, aun a sus enemigos hace estar en paz con él.",
+    "autor": "Proverbios 16:7",
+    "fecha": "2027-07-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 538,
+    "texto": "Mejor es poco con justicia, que muchedumbre de frutos con injusticia.",
+    "autor": "Proverbios 16:8",
+    "fecha": "2027-07-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 539,
+    "texto": "El corazón del hombre piensa su camino; mas el Señor endereza sus pasos.",
+    "autor": "Proverbios 16:9",
+    "fecha": "2027-07-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 540,
+    "texto": "Peso y balanzas justas son del Señor.",
+    "autor": "Proverbios 16:11",
+    "fecha": "2027-07-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 541,
+    "texto": "Con justicia se afirma el trono.",
+    "autor": "Proverbios 16:12",
+    "fecha": "2027-07-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 542,
+    "texto": "Los labios justos son el deleite de los reyes.",
+    "autor": "Proverbios 16:13",
+    "fecha": "2027-07-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 543,
+    "texto": "En la alegría del rostro del rey está la vida.",
+    "autor": "Proverbios 16:15",
+    "fecha": "2027-07-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 544,
+    "texto": "Mejor es adquirir sabiduría que oro preciado.",
+    "autor": "Proverbios 16:16",
+    "fecha": "2027-07-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 545,
+    "texto": "Adquirir inteligencia es preferible a la plata.",
+    "autor": "Proverbios 16:16",
+    "fecha": "2027-07-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 546,
+    "texto": "El que guarda su camino guarda su alma.",
+    "autor": "Proverbios 16:17",
+    "fecha": "2027-07-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 547,
+    "texto": "Antes del quebrantamiento es la soberbia.",
+    "autor": "Proverbios 16:18",
+    "fecha": "2027-07-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 548,
+    "texto": "Antes de la caída es la altivez de espíritu.",
+    "autor": "Proverbios 16:18",
+    "fecha": "2027-07-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 549,
+    "texto": "Mejor es humillar el espíritu con los humildes que repartir botín con los soberbios.",
+    "autor": "Proverbios 16:19",
+    "fecha": "2027-07-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 550,
+    "texto": "El entendido en la palabra hallará el bien.",
+    "autor": "Proverbios 16:20",
+    "fecha": "2027-07-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 551,
+    "texto": "El que confía en el Señor es bienaventurado.",
+    "autor": "Proverbios 16:20",
+    "fecha": "2027-07-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 552,
+    "texto": "El sabio de corazón es llamado prudente.",
+    "autor": "Proverbios 16:21",
+    "fecha": "2027-07-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 553,
+    "texto": "La dulzura de labios aumenta el saber.",
+    "autor": "Proverbios 16:21",
+    "fecha": "2027-07-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 554,
+    "texto": "Manantial de vida es el entendimiento al que lo posee.",
+    "autor": "Proverbios 16:22",
+    "fecha": "2027-07-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 555,
+    "texto": "El corazón del sabio hace prudente su boca.",
+    "autor": "Proverbios 16:23",
+    "fecha": "2027-07-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 556,
+    "texto": "Panal de miel son las palabras suaves.",
+    "autor": "Proverbios 16:24",
+    "fecha": "2027-07-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 557,
+    "texto": "Suavidad al alma y medicina para los huesos.",
+    "autor": "Proverbios 16:24",
+    "fecha": "2027-07-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 558,
+    "texto": "El alma del que trabaja, trabaja para sí.",
+    "autor": "Proverbios 16:26",
+    "fecha": "2027-07-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 559,
+    "texto": "El hombre perverso levanta contienda.",
+    "autor": "Proverbios 16:28",
+    "fecha": "2027-07-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 560,
+    "texto": "Corona de honra es la vejez que se halla en el camino de justicia.",
+    "autor": "Proverbios 16:31",
+    "fecha": "2027-07-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 561,
+    "texto": "Mejor es el que tarda en airarse que el fuerte.",
+    "autor": "Proverbios 16:32",
+    "fecha": "2027-07-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 562,
+    "texto": "El que se enseñorea de su espíritu es mejor que el que toma una ciudad.",
+    "autor": "Proverbios 16:32",
+    "fecha": "2027-07-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 563,
+    "texto": "La suerte se echa en el regazo; mas del Señor es la decisión.",
+    "autor": "Proverbios 16:33",
+    "fecha": "2027-07-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 564,
+    "texto": "Mejor es un bocado seco en paz, que casa llena de banquetes con rencilla.",
+    "autor": "Proverbios 17:1",
+    "fecha": "2027-07-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 565,
+    "texto": "El crisol para la plata, y la hornaza para el oro; pero el Señor prueba los corazones.",
+    "autor": "Proverbios 17:3",
+    "fecha": "2027-07-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 566,
+    "texto": "Corona de los viejos son los nietos.",
+    "autor": "Proverbios 17:6",
+    "fecha": "2027-07-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 567,
+    "texto": "La honra de los hijos son sus padres.",
+    "autor": "Proverbios 17:6",
+    "fecha": "2027-07-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 568,
+    "texto": "El que cubre la falta busca amistad.",
+    "autor": "Proverbios 17:9",
+    "fecha": "2027-08-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 569,
+    "texto": "La reprensión aprovecha al entendido.",
+    "autor": "Proverbios 17:10",
+    "fecha": "2027-08-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 570,
+    "texto": "En todo tiempo ama el amigo, y es como un hermano en tiempo de angustia.",
+    "autor": "Proverbios 17:17",
+    "fecha": "2027-08-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 571,
+    "texto": "El hombre falto de entendimiento presta fianzas.",
+    "autor": "Proverbios 17:18",
+    "fecha": "2027-08-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 572,
+    "texto": "El que ama la disputa ama el pecado.",
+    "autor": "Proverbios 17:19",
+    "fecha": "2027-08-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 573,
+    "texto": "El de corazón perverso jamás hallará el bien.",
+    "autor": "Proverbios 17:20",
+    "fecha": "2027-08-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 574,
+    "texto": "El corazón alegre es buena medicina.",
+    "autor": "Proverbios 17:22",
+    "fecha": "2027-08-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 575,
+    "texto": "El espíritu triste seca los huesos.",
+    "autor": "Proverbios 17:22",
+    "fecha": "2027-08-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 576,
+    "texto": "En el rostro del entendido aparece la sabiduría.",
+    "autor": "Proverbios 17:24",
+    "fecha": "2027-08-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 577,
+    "texto": "El que ahorra sus palabras tiene sabiduría.",
+    "autor": "Proverbios 17:27",
+    "fecha": "2027-08-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 578,
+    "texto": "De espíritu prudente es el hombre entendido.",
+    "autor": "Proverbios 17:27",
+    "fecha": "2027-08-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 579,
+    "texto": "Aun el necio, cuando calla, es contado por sabio.",
+    "autor": "Proverbios 17:28",
+    "fecha": "2027-08-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 580,
+    "texto": "Su deseo busca el que se desvía.",
+    "autor": "Proverbios 18:1",
+    "fecha": "2027-08-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 581,
+    "texto": "Aguas profundas son las palabras de la boca del hombre.",
+    "autor": "Proverbios 18:4",
+    "fecha": "2027-08-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 582,
+    "texto": "Arroyo que rebosa es la fuente de la sabiduría.",
+    "autor": "Proverbios 18:4",
+    "fecha": "2027-08-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 583,
+    "texto": "Los labios del necio traen contienda.",
+    "autor": "Proverbios 18:6",
+    "fecha": "2027-08-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 584,
+    "texto": "La boca del necio es quebrantamiento para sí.",
+    "autor": "Proverbios 18:7",
+    "fecha": "2027-08-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 585,
+    "texto": "Sus labios son lazos para su alma.",
+    "autor": "Proverbios 18:7",
+    "fecha": "2027-08-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 586,
+    "texto": "Las palabras del chismoso son como bocados suaves.",
+    "autor": "Proverbios 18:8",
+    "fecha": "2027-08-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 587,
+    "texto": "Penetran hasta las entrañas.",
+    "autor": "Proverbios 18:8",
+    "fecha": "2027-08-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 588,
+    "texto": "El que es negligente en su trabajo es hermano del hombre disipador.",
+    "autor": "Proverbios 18:9",
+    "fecha": "2027-08-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 589,
+    "texto": "Torre fuerte es el nombre del Señor.",
+    "autor": "Proverbios 18:10",
+    "fecha": "2027-08-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 590,
+    "texto": "A ella correrá el justo, y será levantado.",
+    "autor": "Proverbios 18:10",
+    "fecha": "2027-08-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 591,
+    "texto": "Antes del quebrantamiento se eleva el corazón del hombre.",
+    "autor": "Proverbios 18:12",
+    "fecha": "2027-08-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 592,
+    "texto": "Antes de la honra es la humildad.",
+    "autor": "Proverbios 18:12",
+    "fecha": "2027-08-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 593,
+    "texto": "El que responde palabra antes de oír, le es fatuidad y oprobio.",
+    "autor": "Proverbios 18:13",
+    "fecha": "2027-08-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 594,
+    "texto": "El ánimo del hombre soportará su enfermedad.",
+    "autor": "Proverbios 18:14",
+    "fecha": "2027-08-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 595,
+    "texto": "El corazón del entendido adquiere sabiduría.",
+    "autor": "Proverbios 18:15",
+    "fecha": "2027-08-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 596,
+    "texto": "El oído de los sabios busca la ciencia.",
+    "autor": "Proverbios 18:15",
+    "fecha": "2027-08-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 597,
+    "texto": "La dádiva del hombre le ensancha el camino y le lleva delante de los grandes.",
+    "autor": "Proverbios 18:16",
+    "fecha": "2027-08-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 598,
+    "texto": "Del fruto de la boca del hombre se llenará su vientre.",
+    "autor": "Proverbios 18:20",
+    "fecha": "2027-08-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 599,
+    "texto": "La muerte y la vida están en poder de la lengua.",
+    "autor": "Proverbios 18:21",
+    "fecha": "2027-09-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 600,
+    "texto": "El que halla esposa halla el bien, y alcanza la benevolencia del Señor.",
+    "autor": "Proverbios 18:22",
+    "fecha": "2027-09-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 601,
+    "texto": "El hombre que tiene amigos ha de mostrarse amigo.",
+    "autor": "Proverbios 18:24",
+    "fecha": "2027-09-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 602,
+    "texto": "Amigo hay más unido que un hermano.",
+    "autor": "Proverbios 18:24",
+    "fecha": "2027-09-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 603,
+    "texto": "Mejor es el pobre que camina en integridad, que el de perversos labios y necio.",
+    "autor": "Proverbios 19:1",
+    "fecha": "2027-09-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 604,
+    "texto": "El alma sin ciencia no es buena.",
+    "autor": "Proverbios 19:2",
+    "fecha": "2027-09-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 605,
+    "texto": "La sensatez del hombre detiene su furor.",
+    "autor": "Proverbios 19:11",
+    "fecha": "2027-09-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 606,
+    "texto": "Su honra es pasar por alto la ofensa.",
+    "autor": "Proverbios 19:11",
+    "fecha": "2027-09-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 607,
+    "texto": "De parte del Señor viene la mujer prudente.",
+    "autor": "Proverbios 19:14",
+    "fecha": "2027-09-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 608,
+    "texto": "El que guarda el mandamiento guarda su alma.",
+    "autor": "Proverbios 19:16",
+    "fecha": "2027-09-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 609,
+    "texto": "Al Señor presta el que da al pobre.",
+    "autor": "Proverbios 19:17",
+    "fecha": "2027-09-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 610,
+    "texto": "El bien que ha hecho, el Señor se lo volverá a pagar.",
+    "autor": "Proverbios 19:17",
+    "fecha": "2027-09-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 611,
+    "texto": "Escucha el consejo, y recibe la corrección.",
+    "autor": "Proverbios 19:20",
+    "fecha": "2027-09-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 612,
+    "texto": "Para que seas sabio en tu vejez.",
+    "autor": "Proverbios 19:20",
+    "fecha": "2027-09-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 613,
+    "texto": "Muchos pensamientos hay en el corazón del hombre.",
+    "autor": "Proverbios 19:21",
+    "fecha": "2027-09-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 614,
+    "texto": "Mas el consejo del Señor permanecerá.",
+    "autor": "Proverbios 19:21",
+    "fecha": "2027-09-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 615,
+    "texto": "El temor del Señor es para vida.",
+    "autor": "Proverbios 19:23",
+    "fecha": "2027-09-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 616,
+    "texto": "Honra es del hombre dejar la contienda.",
+    "autor": "Proverbios 20:3",
+    "fecha": "2027-09-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 617,
+    "texto": "El justo que camina en su integridad, dichosos serán sus hijos después de él.",
+    "autor": "Proverbios 20:7",
+    "fecha": "2027-09-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 218,
+    "texto": "Lámpara del Señor es el espíritu del hombre.",
+    "autor": "Proverbios 20:27",
+    "fecha": "2027-09-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 619,
+    "texto": "La gloria de los jóvenes es su fuerza.",
+    "autor": "Proverbios 20:29",
+    "fecha": "2027-09-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 620,
+    "texto": "Hacer justicia y juicio es al Señor más agradable que sacrificio.",
+    "autor": "Proverbios 21:3",
+    "fecha": "2027-09-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 621,
+    "texto": "Los pensamientos del diligente ciertamente tienden a la abundancia.",
+    "autor": "Proverbios 21:5",
+    "fecha": "2027-09-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 622,
+    "texto": "El que sigue la justicia y la misericordia hallará la vida.",
+    "autor": "Proverbios 21:21",
+    "fecha": "2027-09-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 623,
+    "texto": "El que guarda su boca y su lengua, su alma guarda de angustias.",
+    "autor": "Proverbios 21:23",
+    "fecha": "2027-09-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 624,
+    "texto": "No hay sabiduría, ni inteligencia, ni consejo, contra el Señor.",
+    "autor": "Proverbios 21:30",
+    "fecha": "2027-09-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 625,
+    "texto": "El caballo se alista para el día de la batalla; mas el Señor es el que da la victoria.",
+    "autor": "Proverbios 21:31",
+    "fecha": "2027-09-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 626,
+    "texto": "De más estima es el buen nombre que las muchas riquezas.",
+    "autor": "Proverbios 22:1",
+    "fecha": "2027-09-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 627,
+    "texto": "Riquezas, honra y vida son la remuneración de la humildad.",
+    "autor": "Proverbios 22:4",
+    "fecha": "2027-09-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 628,
+    "texto": "Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él.",
+    "autor": "Proverbios 22:6",
+    "fecha": "2027-09-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 629,
+    "texto": "El que siembra iniquidad, iniquidad segará.",
+    "autor": "Proverbios 22:8",
+    "fecha": "2027-10-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 630,
+    "texto": "El ojo misericordioso será bendito, porque dio de su pan al indigente.",
+    "autor": "Proverbios 22:9",
+    "fecha": "2027-10-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 631,
+    "texto": "El que ama la limpieza de corazón tiene la gracia del rey.",
+    "autor": "Proverbios 22:11",
+    "fecha": "2027-10-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 632,
+    "texto": "No traspases los linderos antiguos que pusieron tus padres.",
+    "autor": "Proverbios 22:28",
+    "fecha": "2027-10-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 633,
+    "texto": "No te afanes por hacerte rico; sé prudente, y desiste.",
+    "autor": "Proverbios 23:4",
+    "fecha": "2027-10-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 634,
+    "texto": "Aplica tu corazón a la enseñanza, y tus oídos a las palabras de sabiduría.",
+    "autor": "Proverbios 23:12",
+    "fecha": "2027-10-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 635,
+    "texto": "No tenga tu corazón envidia de los pecadores.",
+    "autor": "Proverbios 23:17",
+    "fecha": "2027-10-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 636,
+    "texto": "Antes persevera en el temor del Señor todo el tiempo.",
+    "autor": "Proverbios 23:17",
+    "fecha": "2027-10-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 637,
+    "texto": "Ciertamente hay fin, y tu esperanza no será cortada.",
+    "autor": "Proverbios 23:18",
+    "fecha": "2027-10-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 638,
+    "texto": "Compra la verdad, y no la vendas; la sabiduría, la enseñanza y la inteligencia.",
+    "autor": "Proverbios 23:23",
+    "fecha": "2027-10-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 639,
+    "texto": "Dame, hijo mío, tu corazón, y miren tus ojos por mis caminos.",
+    "autor": "Proverbios 23:26",
+    "fecha": "2027-10-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 640,
+    "texto": "Con sabiduría se edificará la casa, y con prudencia se afirmará.",
+    "autor": "Proverbios 24:3",
+    "fecha": "2027-10-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 641,
+    "texto": "Con ciencia se llenarán las cámaras de todo bien preciado y agradable.",
+    "autor": "Proverbios 24:4",
+    "fecha": "2027-10-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 642,
+    "texto": "Sabio es el varón fuerte, y de pujante vigor el hombre docto.",
+    "autor": "Proverbios 24:5",
+    "fecha": "2027-10-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 643,
+    "texto": "Si fueres flojo en el día de trabajo, tu fuerza será reducida.",
+    "autor": "Proverbios 24:10",
+    "fecha": "2027-10-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 644,
+    "texto": "Sabe que así es la sabiduría a tu alma.",
+    "autor": "Proverbios 24:14",
+    "fecha": "2027-10-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 645,
+    "texto": "Si la hallares habrá recompensa, y tu esperanza no será cortada.",
+    "autor": "Proverbios 24:14",
+    "fecha": "2027-10-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 646,
+    "texto": "Siete veces cae el justo, y vuelve a levantarse.",
+    "autor": "Proverbios 24:16",
+    "fecha": "2027-10-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 647,
+    "texto": "Cuando cayere tu enemigo, no te regocijes.",
+    "autor": "Proverbios 24:17",
+    "fecha": "2027-10-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 648,
+    "texto": "Teme al Señor, hijo mío, y al rey.",
+    "autor": "Proverbios 24:21",
+    "fecha": "2027-10-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 649,
+    "texto": "Besados serán los labios del que responde palabras rectas.",
+    "autor": "Proverbios 24:26",
+    "fecha": "2027-10-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 650,
+    "texto": "No digas: Como me hizo, así le haré.",
+    "autor": "Proverbios 24:29",
+    "fecha": "2027-10-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 651,
+    "texto": "Gloria de Dios es encubrir un asunto.",
+    "autor": "Proverbios 25:2",
+    "fecha": "2027-10-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 652,
+    "texto": "Como manzana de oro con figuras de plata es la palabra dicha como conviene.",
+    "autor": "Proverbios 25:11",
+    "fecha": "2027-10-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 653,
+    "texto": "Zarcillo de oro es el que reprende al sabio.",
+    "autor": "Proverbios 25:12",
+    "fecha": "2027-10-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 654,
+    "texto": "Como frío de nieve en tiempo de la siega, así es el mensajero fiel.",
+    "autor": "Proverbios 25:13",
+    "fecha": "2027-10-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 655,
+    "texto": "Con larga paciencia se aplaca el príncipe.",
+    "autor": "Proverbios 25:15",
+    "fecha": "2027-10-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 656,
+    "texto": "La lengua blanda quebranta los huesos.",
+    "autor": "Proverbios 25:15",
+    "fecha": "2027-10-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 657,
+    "texto": "Si tu enemigo tuviere hambre, dale de comer pan.",
+    "autor": "Proverbios 25:21",
+    "fecha": "2027-10-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 658,
+    "texto": "Y si tuviere sed, dale de beber agua.",
+    "autor": "Proverbios 25:21",
+    "fecha": "2027-10-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 659,
+    "texto": "El Señor te lo pagará.",
+    "autor": "Proverbios 25:22",
+    "fecha": "2027-10-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 660,
+    "texto": "Como agua fría al alma sedienta, así son las buenas nuevas.",
+    "autor": "Proverbios 25:25",
+    "fecha": "2027-11-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 661,
+    "texto": "Como ciudad derribada y sin muro es el hombre cuyo espíritu no tiene rienda.",
+    "autor": "Proverbios 25:28",
+    "fecha": "2027-11-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 662,
+    "texto": "Como el gorrión en su vagar, así la maldición sin causa nunca vendrá.",
+    "autor": "Proverbios 26:2",
+    "fecha": "2027-11-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 663,
+    "texto": "¿Has visto hombre sabio en su propia opinión? Más esperanza hay del necio.",
+    "autor": "Proverbios 26:12",
+    "fecha": "2027-11-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 664,
+    "texto": "Sin leña se apaga el fuego, y donde no hay chismoso, cesa la contienda.",
+    "autor": "Proverbios 26:20",
+    "fecha": "2027-11-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 665,
+    "texto": "No te jactes del día de mañana; porque no sabes qué dará de sí el día.",
+    "autor": "Proverbios 27:1",
+    "fecha": "2027-11-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 666,
+    "texto": "Alábete el extraño, y no tu propia boca.",
+    "autor": "Proverbios 27:2",
+    "fecha": "2027-11-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 667,
+    "texto": "Mejor es reprensión manifiesta que amor oculto.",
+    "autor": "Proverbios 27:5",
+    "fecha": "2027-11-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 668,
+    "texto": "Fieles son las heridas del que ama.",
+    "autor": "Proverbios 27:6",
+    "fecha": "2027-11-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 669,
+    "texto": "El hombre que se aparta de su lugar es como el ave que se va de su nido.",
+    "autor": "Proverbios 27:8",
+    "fecha": "2027-11-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 670,
+    "texto": "El ungüento y el perfume alegran el corazón.",
+    "autor": "Proverbios 27:9",
+    "fecha": "2027-11-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 671,
+    "texto": "El avisado ve el mal y se esconde; mas los simples pasan y llevan el daño.",
+    "autor": "Proverbios 27:12",
+    "fecha": "2027-11-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 672,
+    "texto": "Hierro con hierro se aguza; y así el hombre aguza el rostro de su amigo.",
+    "autor": "Proverbios 27:17",
+    "fecha": "2027-11-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 673,
+    "texto": "Como en el agua el rostro corresponde al rostro, así el corazón del hombre.",
+    "autor": "Proverbios 27:19",
+    "fecha": "2027-11-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 674,
+    "texto": "Sé diligente en conocer el estado de tus ovejas.",
+    "autor": "Proverbios 27:23",
+    "fecha": "2027-11-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 675,
+    "texto": "Huye el impío sin que nadie lo persiga; mas el justo está confiado.",
+    "autor": "Proverbios 28:1",
+    "fecha": "2027-11-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 676,
+    "texto": "Los que buscan al Señor entienden todas las cosas.",
+    "autor": "Proverbios 28:5",
+    "fecha": "2027-11-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 677,
+    "texto": "El que guarda la ley es hijo prudente.",
+    "autor": "Proverbios 28:7",
+    "fecha": "2027-11-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 678,
+    "texto": "El que aparta su oído para no oír la ley, su oración también es abominable.",
+    "autor": "Proverbios 28:9",
+    "fecha": "2027-11-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 679,
+    "texto": "El que encubre sus pecados no prosperará.",
+    "autor": "Proverbios 28:13",
+    "fecha": "2027-11-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 680,
+    "texto": "Mas el que los confiesa y se aparta alcanzará misericordia.",
+    "autor": "Proverbios 28:13",
+    "fecha": "2027-11-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 681,
+    "texto": "Bienaventurado el hombre que siempre teme a Dios.",
+    "autor": "Proverbios 28:14",
+    "fecha": "2027-11-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 682,
+    "texto": "El que camina en integridad será salvo.",
+    "autor": "Proverbios 28:18",
+    "fecha": "2027-11-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 683,
+    "texto": "El hombre de verdad tendrá muchas bendiciones.",
+    "autor": "Proverbios 28:20",
+    "fecha": "2027-11-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 684,
+    "texto": "El que reprende al hombre, hallará después mayor gracia.",
+    "autor": "Proverbios 28:23",
+    "fecha": "2027-11-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 685,
+    "texto": "El que confía en el Señor prosperará.",
+    "autor": "Proverbios 28:25",
+    "fecha": "2027-11-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 686,
+    "texto": "El que confía en su propio corazón es necio.",
+    "autor": "Proverbios 28:26",
+    "fecha": "2027-11-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 687,
+    "texto": "El que camina en sabiduría será librado.",
+    "autor": "Proverbios 28:26",
+    "fecha": "2027-11-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 688,
+    "texto": "El que da al pobre no tendrá pobreza.",
+    "autor": "Proverbios 28:27",
+    "fecha": "2027-11-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 689,
+    "texto": "Cuando los justos dominan, el pueblo se alegra.",
+    "autor": "Proverbios 29:2",
+    "fecha": "2027-11-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 690,
+    "texto": "El hombre que ama la sabiduría alegra a su padre.",
+    "autor": "Proverbios 29:3",
+    "fecha": "2027-12-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 691,
+    "texto": "El rey con el juicio afirma la tierra.",
+    "autor": "Proverbios 29:4",
+    "fecha": "2027-12-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 692,
+    "texto": "El justo conoce la causa de los pobres.",
+    "autor": "Proverbios 29:7",
+    "fecha": "2027-12-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 693,
+    "texto": "El sabio apacigua la ira.",
+    "autor": "Proverbios 29:8",
+    "fecha": "2027-12-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 694,
+    "texto": "El necio da rienda suelta a todo su espíritu.",
+    "autor": "Proverbios 29:11",
+    "fecha": "2027-12-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 695,
+    "texto": "Mas el sabio al final lo sosiega.",
+    "autor": "Proverbios 29:11",
+    "fecha": "2027-12-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 696,
+    "texto": "La vara y la corrección dan sabiduría.",
+    "autor": "Proverbios 29:15",
+    "fecha": "2027-12-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 697,
+    "texto": "Corrige a tu hijo, y te dará descanso.",
+    "autor": "Proverbios 29:17",
+    "fecha": "2027-12-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 698,
+    "texto": "Donde no hay visión, el pueblo se desenfrena.",
+    "autor": "Proverbios 29:18",
+    "fecha": "2027-12-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 699,
+    "texto": "Mas el que guarda la ley es bienaventurado.",
+    "autor": "Proverbios 29:18",
+    "fecha": "2027-12-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 700,
+    "texto": "¿Has visto hombre ligero en sus palabras? Más esperanza hay del necio.",
+    "autor": "Proverbios 29:20",
+    "fecha": "2027-12-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 701,
+    "texto": "La soberbia del hombre le abate.",
+    "autor": "Proverbios 29:23",
+    "fecha": "2027-12-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 702,
+    "texto": "Pero al humilde de espíritu sustenta la honra.",
+    "autor": "Proverbios 29:23",
+    "fecha": "2027-12-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 703,
+    "texto": "El temor del hombre pondrá lazo.",
+    "autor": "Proverbios 29:25",
+    "fecha": "2027-12-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 704,
+    "texto": "Mas el que confía en el Señor será levantado.",
+    "autor": "Proverbios 29:25",
+    "fecha": "2027-12-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 705,
+    "texto": "Muchos buscan el favor del príncipe.",
+    "autor": "Proverbios 29:26",
+    "fecha": "2027-12-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 706,
+    "texto": "Mas del Señor viene el juicio de cada uno.",
+    "autor": "Proverbios 29:26",
+    "fecha": "2027-12-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 707,
+    "texto": "Toda palabra de Dios es limpia; él es escudo a los que en él esperan.",
+    "autor": "Proverbios 30:5",
+    "fecha": "2027-12-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 708,
+    "texto": "No añadas a sus palabras, para que no te reprenda.",
+    "autor": "Proverbios 30:6",
+    "fecha": "2027-12-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 709,
+    "texto": "Vanidad y palabra mentirosa aparta de mí.",
+    "autor": "Proverbios 30:8",
+    "fecha": "2027-12-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 710,
+    "texto": "No me des pobreza ni riquezas; manténme del pan necesario.",
+    "autor": "Proverbios 30:8",
+    "fecha": "2027-12-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 711,
+    "texto": "Abre tu boca por el mudo en el juicio de todos los desvalidos.",
+    "autor": "Proverbios 31:8",
+    "fecha": "2027-12-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 712,
+    "texto": "Abre tu boca, juzga con justicia.",
+    "autor": "Proverbios 31:9",
+    "fecha": "2027-12-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 713,
+    "texto": "Defiende la causa del pobre y del menesteroso.",
+    "autor": "Proverbios 31:9",
+    "fecha": "2027-12-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 714,
+    "texto": "Mujer virtuosa, ¿quién la hallará? Porque su estima sobrepasa a la de las piedras preciosas.",
+    "autor": "Proverbios 31:10",
+    "fecha": "2027-12-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 715,
+    "texto": "El corazón de su marido está en ella confiado.",
+    "autor": "Proverbios 31:11",
+    "fecha": "2027-12-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 716,
+    "texto": "Le da ella bien y no mal todos los días de su vida.",
+    "autor": "Proverbios 31:12",
+    "fecha": "2027-12-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 717,
+    "texto": "Fuerza y honor son su vestidura; y se ríe de lo por venir.",
+    "autor": "Proverbios 31:25",
+    "fecha": "2027-12-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 718,
+    "texto": "Abre su boca con sabiduría, y la ley de clemencia está en su lengua.",
+    "autor": "Proverbios 31:26",
+    "fecha": "2027-12-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 719,
+    "texto": "Engañosa es la gracia, y vana la hermosura.",
+    "autor": "Proverbios 31:30",
+    "fecha": "2027-12-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 720,
+    "texto": "La mujer que teme al Señor, esa será alabada.",
+    "autor": "Proverbios 31:30",
+    "fecha": "2027-12-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+  {
+    "id": 721,
+    "texto": "He aquí, yo hago nuevas todas las cosas.",
+    "autor": "Apocalipsis 21:5",
+    "fecha": "2028-01-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 722,
+    "texto": "Tu palabra es una lámpara a mis pies y una luz a mi camino.",
+    "autor": "Salmos 119:105",
+    "fecha": "2028-01-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 723,
+    "texto": "El Señor es mi luz y mi salvación; ¿de quién temeré?",
+    "autor": "Salmos 27:1",
+    "fecha": "2028-01-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 724,
+    "texto": "Pongan su mirada en las cosas de arriba, no en las de la tierra.",
+    "autor": "Colosenses 3:2",
+    "fecha": "2028-01-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 725,
+    "texto": "Jesucristo es el mismo ayer, hoy y por los siglos.",
+    "autor": "Hebreos 13:8",
+    "fecha": "2028-01-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 726,
+    "texto": "Porque para Dios nada es imposible.",
+    "autor": "Lucas 1:37",
+    "fecha": "2028-01-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 727,
+    "texto": "En el mundo tendréis aflicción; pero confiad, yo he vencido al mundo.",
+    "autor": "Juan 16:33",
+    "fecha": "2028-01-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 728,
+    "texto": "El que comenzó en vosotros la buena obra, la perfeccionará.",
+    "autor": "Filipenses 1:6",
+    "fecha": "2028-01-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 729,
+    "texto": "No te canses de hacer el bien, porque a su tiempo segarás.",
+    "autor": "Gálatas 6:9",
+    "fecha": "2028-01-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 730,
+    "texto": "Sean fuertes y valientes. No tengan miedo ni se aterroricen.",
+    "autor": "Deuteronomio 31:6",
+    "fecha": "2028-01-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 731,
+    "texto": "El Señor es bueno; su gran amor perdura para siempre.",
+    "autor": "Salmos 100:5",
+    "fecha": "2028-01-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 732,
+    "texto": "Encomienda al Señor tus afanes, y él te sostendrá.",
+    "autor": "Salmos 55:22",
+    "fecha": "2028-01-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 733,
+    "texto": "Alégrense siempre en el Señor. Insisto: ¡Alégrense!",
+    "autor": "Filipenses 4:4",
+    "fecha": "2028-01-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 734,
+    "texto": "La paz de Dios, que sobrepasa todo entendimiento, cuidará sus corazones.",
+    "autor": "Filipenses 4:7",
+    "fecha": "2028-01-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 735,
+    "texto": "Dios es nuestro amparo y nuestra fortaleza.",
+    "autor": "Salmos 46:1",
+    "fecha": "2028-01-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 736,
+    "texto": "El Señor pelea por vosotros, y vosotros estaréis tranquilos.",
+    "autor": "Éxodo 14:14",
+    "fecha": "2028-01-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 737,
+    "texto": "Porque por gracia sois salvos por medio de la fe.",
+    "autor": "Efesios 2:8",
+    "fecha": "2028-01-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 738,
+    "texto": "Jehová es mi fortaleza y mi escudo; en él confió mi corazón.",
+    "autor": "Salmos 28:7",
+    "fecha": "2028-01-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 739,
+    "texto": "El que habita al abrigo del Altísimo morará bajo la sombra del Omnipotente.",
+    "autor": "Salmos 91:1",
+    "fecha": "2028-01-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 740,
+    "texto": "Llamad, y se os abrirá; buscad, y hallaréis.",
+    "autor": "Mateo 7:7",
+    "fecha": "2028-01-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 741,
+    "texto": "Confía en el Señor de todo corazón.",
+    "autor": "Proverbios 3:5",
+    "fecha": "2028-01-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 742,
+    "texto": "Sean amables unos con otros, misericordiosos, perdonándose unos a otros.",
+    "autor": "Efesios 4:32",
+    "fecha": "2028-01-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 743,
+    "texto": "La fe es la certeza de lo que se espera, la convicción de lo que no se ve.",
+    "autor": "Hebreos 11:1",
+    "fecha": "2028-01-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 744,
+    "texto": "El Señor cumplirá su propósito en mí.",
+    "autor": "Salmos 138:8",
+    "fecha": "2028-01-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 745,
+    "texto": "Todo lo que hagáis, hacedlo de corazón, como para el Señor.",
+    "autor": "Colosenses 3:23",
+    "fecha": "2028-01-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 746,
+    "texto": "Gustad, y ved que es bueno el Señor.",
+    "autor": "Salmos 34:8",
+    "fecha": "2028-01-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 747,
+    "texto": "Si Dios es por nosotros, ¿quién contra nosotros?",
+    "autor": "Romanos 8:31",
+    "fecha": "2028-01-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 748,
+    "texto": "Pero fiel es el Señor, que os afirmará y guardará del mal.",
+    "autor": "2 Tesalonicenses 3:3",
+    "fecha": "2028-01-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 749,
+    "texto": "Sean constantes en la oración.",
+    "autor": "Romanos 12:12",
+    "fecha": "2028-01-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 750,
+    "texto": "Ustedes son la sal de la tierra.",
+    "autor": "Mateo 5:13",
+    "fecha": "2028-01-30",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 751,
+    "texto": "Ustedes son la luz del mundo.",
+    "autor": "Mateo 5:14",
+    "fecha": "2028-01-31",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 752,
+    "texto": "Nuevas son sus misericordias cada mañana.",
+    "autor": "Lamentaciones 3:23",
+    "fecha": "2028-02-01",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 753,
+    "texto": "Hágase todo entre vosotros con amor.",
+    "autor": "1 Corintios 16:14",
+    "fecha": "2028-02-02",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 754,
+    "texto": "Pidan, y se les dará.",
+    "autor": "Mateo 7:7",
+    "fecha": "2028-02-03",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 755,
+    "texto": "Él sana a los quebrantados de corazón.",
+    "autor": "Salmos 147:3",
+    "fecha": "2028-02-04",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 756,
+    "texto": "Jehová te guardará de todo mal; él guardará tu alma.",
+    "autor": "Salmos 121:7",
+    "fecha": "2028-02-05",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 757,
+    "texto": "No te afanes por el mañana.",
+    "autor": "Mateo 6:34",
+    "fecha": "2028-02-06",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 758,
+    "texto": "El amor nunca deja de ser.",
+    "autor": "1 Corintios 13:8",
+    "fecha": "2028-02-07",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 759,
+    "texto": "En paz me acostaré, y asimismo dormiré.",
+    "autor": "Salmos 4:8",
+    "fecha": "2028-02-08",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 760,
+    "texto": "Crea en mí, oh Dios, un corazón limpio.",
+    "autor": "Salmos 51:10",
+    "fecha": "2028-02-09",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 761,
+    "texto": "Estad quietos, y conoced que yo soy Dios.",
+    "autor": "Salmos 46:10",
+    "fecha": "2028-02-10",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 762,
+    "texto": "El gozo del Señor es mi fortaleza.",
+    "autor": "Nehemías 8:10",
+    "fecha": "2028-02-11",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 763,
+    "texto": "Clama a mí, y yo te responderé.",
+    "autor": "Jeremías 33:3",
+    "fecha": "2028-02-12",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 764,
+    "texto": "Su gracia es suficiente para ti.",
+    "autor": "2 Corintios 12:9",
+    "fecha": "2028-02-13",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 765,
+    "texto": "Amémonos unos a otros, porque el amor es de Dios.",
+    "autor": "1 Juan 4:7",
+    "fecha": "2028-02-14",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 766,
+    "texto": "Cristo vive en mí.",
+    "autor": "Gálatas 2:20",
+    "fecha": "2028-02-15",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 767,
+    "texto": "Lámpara es a mis pies tu palabra.",
+    "autor": "Salmos 119:105",
+    "fecha": "2028-02-16",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 768,
+    "texto": "El Señor es mi pastor; nada me faltará.",
+    "autor": "Salmos 23:1",
+    "fecha": "2028-02-17",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 769,
+    "texto": "Vengan a mí los que están cansados.",
+    "autor": "Mateo 11:28",
+    "fecha": "2028-02-18",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 770,
+    "texto": "Yo soy el camino, la verdad y la vida.",
+    "autor": "Juan 14:6",
+    "fecha": "2028-02-19",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 771,
+    "texto": "Fiel es Dios, que nos llamó.",
+    "autor": "1 Corintios 1:9",
+    "fecha": "2028-02-20",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 772,
+    "texto": "No temas, porque yo estoy contigo.",
+    "autor": "Isaías 41:10",
+    "fecha": "2028-02-21",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 773,
+    "texto": "Esfuérzate y sé valiente.",
+    "autor": "Josué 1:9",
+    "fecha": "2028-02-22",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 774,
+    "texto": "La paz os dejo, mi paz os doy.",
+    "autor": "Juan 14:27",
+    "fecha": "2028-02-23",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 775,
+    "texto": "Cualquiera que pida, recibe.",
+    "autor": "Mateo 7:8",
+    "fecha": "2028-02-24",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 776,
+    "texto": "Dios es amor.",
+    "autor": "1 Juan 4:8",
+    "fecha": "2028-02-25",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 777,
+    "texto": "Cristo nos hizo libres.",
+    "autor": "Gálatas 5:1",
+    "fecha": "2028-02-26",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 778,
+    "texto": "El Señor es fiel.",
+    "autor": "2 Tesalonicenses 3:3",
+    "fecha": "2028-02-27",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 779,
+    "texto": "Alaben al Señor, porque él es bueno.",
+    "autor": "Salmos 136:1",
+    "fecha": "2028-02-28",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  },
+  {
+    "id": 780,
+    "texto": "Nuestra ayuda viene del Señor.",
+    "autor": "Salmos 121:2",
+    "fecha": "2028-02-29",
+    "imagenUrl": "https://raw.githubusercontent.com/eddyklk/ApiFrases/main/Fondo.jpg"
+  }
+]
